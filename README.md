@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/command-throne.svg" width="100%" alt="A gothic Data Forge command throne surrounded by glowing terminal screens, as a Chapter Master in cobalt-and-gold Marneus Calgar armor resembling Hrithik strides up the dais and takes his seat" />
+  <img src="./assets/command-throne.svg" width="100%" alt="A gothic Data Forge command throne surrounded by glowing terminal screens, as a Chapter Master in Marneus Calgar armor with Hrithik's likeness marches up the center aisle, takes his seat on the throne, then rises to work at the Deploy Node 02 terminal" />
 </p>
 
 <p align="center">
