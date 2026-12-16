@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img" aria-labelledby="title desc">
+  <title id="title">Returning to the Data Forge Terminals</title>
+  <desc id="desc">A closing scene styled after the original command-throne photo: viewed from behind in cobalt-and-gold Marneus Calgar armor with dorsal power pack and crimson cape, the Chapter Master marches forward down the vaulted chamber toward a bank of glowing green-and-blue terminal screens to get back to work.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#02050b"/>
+      <stop offset=".55" stop-color="#07152d"/>
+      <stop offset="1" stop-color="#02050b"/>
+    </linearGradient>
+    <radialGradient id="terminalHalo" cx="50%" cy="48%" r="44%">
+      <stop offset="0" stop-color="#3976d6" stop-opacity=".46"/>
+      <stop offset=".45" stop-color="#1d5c55" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#02050b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gravisBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b94f2"/>
+      <stop offset=".45" stop-color="#164ba8"/>
+      <stop offset="1" stop-color="#071b48"/>
+    </linearGradient>
+    <linearGradient id="gravisDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d55b8"/>
+      <stop offset="1" stop-color="#051333"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff1a8"/>
+      <stop offset=".48" stop-color="#d7b35c"/>
+      <stop offset="1" stop-color="#72501f"/>
+    </linearGradient>
+    <linearGradient id="crimsonCape" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a82436"/>
+      <stop offset=".6" stop-color="#8b1e2d"/>
+      <stop offset="1" stop-color="#3f0b13"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8eb8ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3976d6" stop-opacity=".2"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame">
+      <rect x="12" y="12" width="1076" height="336" rx="12"/>
+    </clipPath>
+    <style>
+      .march-root { animation: march-to-terminals 12s cubic-bezier(.4, 0, .2, 1) infinite; }
+      .march-l { transform-box: fill-box; transform-origin: 50% 0%; animation: step-l 1s ease-in-out infinite; }
+      .march-r { transform-box: fill-box; transform-origin: 50% 0%; animation: step-r 1s ease-in-out infinite; }
+      .march-cape { transform-box: fill-box; transform-origin: 50% 0%; animation: cape-sway 2s ease-in-out infinite; }
+      .center-cue { animation: cue-pulse 12s ease-in-out infinite; }
+
+      @keyframes march-to-terminals {
+        0%      { opacity: 0; transform: translate(550px, 52px) scale(1.18); }
+        10%     { opacity: 1; transform: translate(550px, 44px) scale(1.15); }
+        58%     { opacity: 1; transform: translate(550px, 4px) scale(0.95); }
+        88%     { opacity: 1; transform: translate(550px, 4px) scale(0.95); }
+        96%, 100%{ opacity: 0; transform: translate(550px, 0px) scale(0.93); }
+      }
+      @keyframes step-l {
+        0%, 100% { transform: translateY(0px) scaleY(1); }
+        50%      { transform: translateY(-7px) scaleY(0.92); }
+      }
+      @keyframes step-r {
+        0%, 100% { transform: translateY(-7px) scaleY(0.92); }
+        50%      { transform: translateY(0px) scaleY(1); }
+      }
+      @keyframes cape-sway {
+        0%, 100% { transform: skewX(-1.5deg); }
+        50%      { transform: skewX(1.5deg); }
+      }
+      @keyframes cue-pulse {
+        0%, 50% { opacity: 0.35; }
+        62%, 88%{ opacity: 1; }
+        96%, 100%{ opacity: 0.35; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .march-root, .march-l, .march-r, .march-cape, .center-cue { animation: none !important; }
+        .march-root { opacity: 1; transform: translate(550px, 14px) scale(1); }
+        .center-cue { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1100" height="360" rx="18" fill="#02050b"/>
+  <rect x="1" y="1" width="1098" height="358" rx="17" fill="url(#bg)" stroke="#d7b35c" stroke-opacity=".6" stroke-width="2"/>
+
+  <g clip-path="url(#frame)">
+    <rect x="12" y="12" width="1076" height="336" fill="url(#terminalHalo)"/>
+
+    <!-- Towering Gothic Cogitator Spire & Servo-Arms (echoing data-forge-command-throne.jpeg) -->
+    <g fill="none" stroke="#1c3d7a" stroke-opacity=".55">
+      <path d="M550 18 C460 58 424 128 424 300 M550 18 C640 58 676 128 676 300" stroke-width="3"/>
+      <path d="M220 34 C162 82 140 150 140 310 M880 34 C938 82 960 150 960 310" stroke-width="2" stroke-opacity=".4"/>
+    </g>
+    <!-- Mechanical servo-arms holding suspended monitor banks -->
+    <g fill="none" stroke="#72501f" stroke-width="5" stroke-linecap="round">
+      <path d="M472 110 L356 74 L298 118"/>
+      <path d="M628 110 L744 74 L802 118"/>
+      <path d="M452 178 L330 198 L254 226"/>
+      <path d="M648 178 L770 198 L846 226"/>
+    </g>
+    <g fill="#d7b35c">
+      <circle cx="356" cy="74" r="5"/><circle cx="744" cy="74" r="5"/>
+      <circle cx="330" cy="198" r="5"/><circle cx="770" cy="198" r="5"/>
+    </g>
+
+    <!-- Central Cogitator Arch & Main Terminal Console -->
+    <g transform="translate(550 0)">
+      <path d="M0 32 L-70 94 L-76 268 L76 268 L70 94 Z" fill="#07152d" stroke="url(#goldTrim)" stroke-width="2.2"/>
+      <!-- Cogitator skull/gear crest -->
+      <circle cx="0" cy="78" r="18" fill="#02050b" stroke="#d7b35c" stroke-width="2"/>
+      <circle cx="0" cy="78" r="9" fill="none" stroke="#8eb8ff" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <circle cx="0" cy="78" r="3" fill="#e22d36" filter="url(#glow)"/>
+      <!-- Main glowing central screen -->
+      <rect x="-86" y="114" width="172" height="92" rx="6" fill="#03121e" stroke="#6ee7b7" stroke-opacity=".8" stroke-width="2" filter="url(#glow)"/>
+      <g font-family="Consolas, monospace" font-size="9" fill="#6ee7b7">
+        <text x="-74" y="132">&gt; SESSION: FORGE_CORE</text>
+        <text x="-74" y="148" fill="#8eb8ff">&gt; PIPELINES: RUNNING</text>
+        <text x="-74" y="164" fill="#d7b35c">&gt; QUEUE: 5 ACTIVE OPS</text>
+      </g>
+      <g class="center-cue">
+        <rect x="-74" y="174" width="148" height="20" rx="3" fill="#0a2b28" stroke="#6ee7b7" stroke-width="1.2"/>
+        <text x="0" y="187" fill="#d7b35c" font-family="Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1" text-anchor="middle">&gt; BACK TO WORK...</text>
+      </g>
+    </g>
+
+    <!-- Suspended Left Terminal Cluster (green/cyan cogitator glow matching original photo) -->
+    <g transform="translate(154 96)">
+      <rect width="116" height="72" rx="5" fill="#03121e" stroke="#6ee7b7" stroke-opacity=".75" stroke-width="1.6"/>
+      <rect x="10" y="14" width="76" height="4" rx="1" fill="#6ee7b7" opacity=".8"/>
+      <rect x="10" y="24" width="94" height="4" rx="1" fill="#8eb8ff" opacity=".7"/>
+      <rect x="10" y="34" width="60" height="4" rx="1" fill="#6ee7b7" opacity=".7"/>
+      <rect x="10" y="44" width="84" height="4" rx="1" fill="#d7b35c" opacity=".7"/>
+      <rect x="10" y="54" width="48" height="4" rx="1" fill="#6ee7b7" opacity=".85"/>
+    </g>
+    <g transform="translate(290 118)">
+      <rect width="128" height="82" rx="5" fill="#03121e" stroke="#8eb8ff" stroke-width="1.8"/>
+      <text x="10" y="18" fill="#6ee7b7" font-family="Consolas, monospace" font-size="8.5">SQL // ENGINE</text>
+      <path d="M10 64 L32 48 L56 54 L82 34 L114 42" fill="none" stroke="#6ee7b7" stroke-width="1.8"/>
+      <rect x="10" y="22" width="108" height="2" fill="#6ee7b7" opacity=".35">
+        <animate attributeName="y" values="22;72;22" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g transform="translate(198 192)">
+      <rect width="136" height="78" rx="5" fill="#03121e" stroke="#d7b35c" stroke-opacity=".8" stroke-width="1.6"/>
+      <text x="10" y="18" fill="#d7b35c" font-family="Consolas, monospace" font-size="8.5">DEPLOY // LOG</text>
+      <text x="10" y="36" fill="#6ee7b7" font-family="Consolas, monospace" font-size="8">&gt; BUILD PASSED</text>
+      <text x="10" y="50" fill="#8eb8ff" font-family="Consolas, monospace" font-size="8">&gt; TESTS: GREEN</text>
+      <text x="10" y="64" fill="#6ee7b7" font-family="Consolas, monospace" font-size="8">&gt; READY TO SHIP</text>
+    </g>
+
+    <!-- Suspended Right Terminal Cluster -->
+    <g transform="translate(830 96)">
+      <rect width="116" height="72" rx="5" fill="#03121e" stroke="#6ee7b7" stroke-opacity=".75" stroke-width="1.6"/>
+      <rect x="10" y="14" width="84" height="4" rx="1" fill="#6ee7b7" opacity=".8"/>
+      <rect x="10" y="24" width="64" height="4" rx="1" fill="#d7b35c" opacity=".75"/>
+      <rect x="10" y="34" width="92" height="4" rx="1" fill="#8eb8ff" opacity=".7"/>
+      <rect x="10" y="44" width="70" height="4" rx="1" fill="#6ee7b7" opacity=".75"/>
+      <rect x="10" y="54" width="52" height="4" rx="1" fill="#6ee7b7" opacity=".85"/>
+    </g>
+    <g transform="translate(682 118)">
+      <rect width="128" height="82" rx="5" fill="#03121e" stroke="#8eb8ff" stroke-width="1.8"/>
+      <text x="10" y="18" fill="#6ee7b7" font-family="Consolas, monospace" font-size="8.5">AGENT // OPS</text>
+      <circle cx="34" cy="50" r="14" fill="none" stroke="#6ee7b7" stroke-width="3" stroke-dasharray="60 28"/>
+      <rect x="60" y="36" width="54" height="6" rx="2" fill="#8eb8ff"/>
+      <rect x="60" y="48" width="42" height="6" rx="2" fill="#d7b35c"/>
+      <rect x="60" y="60" width="48" height="6" rx="2" fill="#6ee7b7"/>
+    </g>
+    <g transform="translate(766 192)">
+      <rect width="136" height="78" rx="5" fill="#03121e" stroke="#d7b35c" stroke-opacity=".8" stroke-width="1.6"/>
+      <text x="10" y="18" fill="#d7b35c" font-family="Consolas, monospace" font-size="8.5">SENTINEL // GATE</text>
+      <text x="10" y="36" fill="#6ee7b7" font-family="Consolas, monospace" font-size="8">&gt; CODE: VERIFIED</text>
+      <text x="10" y="50" fill="#8eb8ff" font-family="Consolas, monospace" font-size="8">&gt; COMMIT: PUSHED</text>
+      <text x="10" y="64" fill="#d7b35c" font-family="Consolas, monospace" font-size="8">&gt; NEXT MISSION...</text>
+    </g>
+
+    <!-- Chamber floor + atmospheric mist -->
+    <rect x="12" y="266" width="1076" height="82" fill="#030812"/>
+    <path d="M12 266 H1088" stroke="#3976d6" stroke-opacity=".55" stroke-width="1.5"/>
+    <g stroke="#234d99" stroke-opacity=".35" stroke-width="1">
+      <path d="M550 266 V348 M430 266 L340 348 M670 266 L760 348 M290 266 L140 348 M810 266 L960 348"/>
+      <path d="M12 292 H1088 M12 318 H1088"/>
+    </g>
+    <rect x="12" y="230" width="1076" height="70" fill="url(#mist)"/>
+
+    <!-- REAR-VIEW CHAPTER MASTER MARCHING FORWARD INTO THE TERMINALS (homage to original photo) -->
+    <g class="march-root">
+      <ellipse cx="0" cy="272" rx="48" ry="8" fill="#000" opacity=".6"/>
+      <g class="march-l" stroke="#02050b" stroke-width="2" stroke-linejoin="round">
+        <path d="M-30 206 L-8 206 L-10 252 L-36 252 Z" fill="url(#gravisDark)"/>
+        <path d="M-38 248 L-8 248 L-6 272 L-40 272 Z" fill="#071b48" stroke="#d7b35c" stroke-width="1.5"/>
+      </g>
+      <g class="march-r" stroke="#02050b" stroke-width="2" stroke-linejoin="round">
+        <path d="M8 206 L30 206 L36 252 L10 252 Z" fill="url(#gravisDark)"/>
+        <path d="M8 248 L38 248 L40 272 L6 272 Z" fill="#071b48" stroke="#d7b35c" stroke-width="1.5"/>
+      </g>
+      <!-- Flowing crimson cape -->
+      <g class="march-cape">
+        <path d="M-40 152 L-52 254 L0 262 L52 254 L40 152 Z" fill="url(#crimsonCape)" stroke="#d7b35c" stroke-width="1.8" stroke-linejoin="round"/>
+      </g>
+      <!-- Pauldrons & Gauntlets -->
+      <path d="M-34 140 C-56 136 -66 152 -62 176 L-34 176 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.5"/>
+      <path d="M34 140 C56 136 66 152 62 176 L34 176 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.5"/>
+      <path d="M-64 176 L-42 176 L-40 216 L-66 214 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2"/>
+      <path d="M42 176 L64 176 L66 214 L40 216 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2"/>
+      <!-- Dorsal Power Pack with twin exhaust vents & Ultima crest -->
+      <path d="M-26 134 H26 L22 192 H-22 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="-26" cy="144" r="10" fill="#07152d" stroke="#d7b35c" stroke-width="2"/>
+      <circle cx="26" cy="144" r="10" fill="#07152d" stroke="#d7b35c" stroke-width="2"/>
+      <circle cx="0" cy="160" r="11" fill="#07152d" stroke="#d7b35c" stroke-width="1.8"/>
+      <path d="M-5 156 A5 5 0 1 1 5 156 M-6 163 H-2 M2 163 H6" fill="none" stroke="#f4ead5" stroke-width="1.6"/>
+      <!-- Iron Halo & back of Hrithik's dark hair -->
+      <path d="M-28 116 A30 30 0 0 1 28 116" fill="none" stroke="url(#goldTrim)" stroke-width="3" filter="url(#glow)"/>
+      <path d="M-15 114 C-17 98 -12 86 0 86 C12 86 17 98 15 114 L12 132 H-12 Z" fill="#111318" stroke="#02050b" stroke-width="1"/>
+    </g>
+
+    <!-- Bottom status caption -->
+    <g font-family="Consolas, monospace" font-size="11" letter-spacing="2">
+      <text x="68" y="336" fill="#d7b35c" opacity=".9">FORGE SHIFT // RETURNING TO THE TERMINALS</text>
+      <text x="1014" y="336" fill="#6ee7b7" text-anchor="end">STATUS · BUILDING</text>
+      <circle cx="1028" cy="332" r="4" fill="#6ee7b7" filter="url(#glow)">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <rect x="12" y="12" width="1076" height="336" rx="12" fill="none" stroke="#d7b35c" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M32 54V28h26M1068 54V28h-26M32 306v26h26M1068 306v26h-26" fill="none" stroke="#d7b35c" stroke-width="3.5"/>
+</svg>

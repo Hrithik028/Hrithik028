@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/command-throne.svg" width="100%" alt="A gothic Data Forge command throne surrounded by glowing terminal screens, as a Chapter Master in Marneus Calgar armor with Hrithik's likeness marches up the center aisle, takes his seat on the throne, then rises to work at the Deploy Node 02 terminal" />
+  <img src="./assets/command-throne.svg" width="100%" alt="A gothic Data Forge command throne surrounded by glowing terminal screens, as a Chapter Master in Marneus Calgar armor with Hrithik's likeness strides up the dais and takes his seat on the throne" />
 </p>
 
 <p align="center">
@@ -15,17 +15,17 @@
 </p>
 
 <p align="center">
-  <img src="./assets/profile-console.svg" width="100%" alt="Hrithik's Data Forge profile console with biography, featured projects, technical disciplines, and working principles" />
+  <img src="./assets/profile-console.svg" width="100%" alt="Hrithik's Data Forge profile console with biography, active campaigns, technical disciplines, and working principles" />
 </p>
 
 <details>
 <summary><strong>Accessible text dossier</strong></summary>
 
-I’m **Hrithik**, a data-focused builder working across analytics, software, and practical automation. I turn messy data and business questions into clear insights, useful dashboards, and maintainable software products. My path sits between **Data Analyst**, **Analytics Engineer**, and **Full-Stack Developer**.
+I’m **Hrithik**, a data & software builder working across analytics, full-stack systems, and AI tooling. I turn messy data and complex workflows into clear insights, reliable CI gates, and maintainable software products. My path sits across **Data Analyst**, **Analytics Engineer**, **Full-Stack Developer**, and **AI Systems Builder**.
 
-- **WorkflowHQ:** Full-stack workflow platform built with React, Express, PostgreSQL, and REST APIs.
-- **Breaking Games:** SQL and Python analysis across marketing, Shopify, product performance, and customer behaviour.
-- **Engineering OS:** Living technical profile documenting projects, contribution activity, and technical growth.
+- **CodeSentinel:** AI-aware CI/CD quality gate combining deterministic tests, security checks, runtime validation, and Atlassian Forge PR telemetry.
+- **WorkflowHQ:** Full-stack task workflow platform built with TypeScript, React, Express, PostgreSQL, and REST APIs.
+- **Relay & Crewweave:** Cross-device AI companion for remote PC operations (Relay) and multi-agent workflow review and tracing (Crewweave).
 - **Working principle:** Validate the data before trusting the conclusion.
 
 </details>
@@ -74,6 +74,10 @@ I’m **Hrithik**, a data-focused builder working across analytics, software, an
 
 <p align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="./assets/forge-departure.svg" width="100%" alt="Closing scene: viewed from behind in cobalt-and-gold Marneus Calgar armor with crimson cape, the Chapter Master marches forward toward glowing Data Forge terminal screens to get back to work" />
 </p>
 
 <p align="center">
