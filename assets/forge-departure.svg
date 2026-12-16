@@ -42,43 +42,6 @@
     <clipPath id="frame">
       <rect x="12" y="12" width="1076" height="336" rx="12"/>
     </clipPath>
-    <style>
-      .march-root { animation: march-to-terminals 12s cubic-bezier(.4, 0, .2, 1) infinite; }
-      .march-l { transform-box: fill-box; transform-origin: 50% 0%; animation: step-l 1s ease-in-out infinite; }
-      .march-r { transform-box: fill-box; transform-origin: 50% 0%; animation: step-r 1s ease-in-out infinite; }
-      .march-cape { transform-box: fill-box; transform-origin: 50% 0%; animation: cape-sway 2s ease-in-out infinite; }
-      .center-cue { animation: cue-pulse 12s ease-in-out infinite; }
-
-      @keyframes march-to-terminals {
-        0%      { opacity: 0; transform: translate(550px, 52px) scale(1.18); }
-        10%     { opacity: 1; transform: translate(550px, 44px) scale(1.15); }
-        58%     { opacity: 1; transform: translate(550px, 4px) scale(0.95); }
-        88%     { opacity: 1; transform: translate(550px, 4px) scale(0.95); }
-        96%, 100%{ opacity: 0; transform: translate(550px, 0px) scale(0.93); }
-      }
-      @keyframes step-l {
-        0%, 100% { transform: translateY(0px) scaleY(1); }
-        50%      { transform: translateY(-7px) scaleY(0.92); }
-      }
-      @keyframes step-r {
-        0%, 100% { transform: translateY(-7px) scaleY(0.92); }
-        50%      { transform: translateY(0px) scaleY(1); }
-      }
-      @keyframes cape-sway {
-        0%, 100% { transform: skewX(-1.5deg); }
-        50%      { transform: skewX(1.5deg); }
-      }
-      @keyframes cue-pulse {
-        0%, 50% { opacity: 0.35; }
-        62%, 88%{ opacity: 1; }
-        96%, 100%{ opacity: 0.35; }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .march-root, .march-l, .march-r, .march-cape, .center-cue { animation: none !important; }
-        .march-root { opacity: 1; transform: translate(550px, 14px) scale(1); }
-        .center-cue { opacity: 1; }
-      }
-    </style>
   </defs>
 
   <rect width="1100" height="360" rx="18" fill="#02050b"/>
@@ -123,7 +86,8 @@
 
     <!-- Unobstructed Top HUD: Chamber label (left) & glowing Back-to-Work cue (right, clear of march path) -->
     <text x="72" y="54" fill="#8eb8ff" font-family="Consolas, monospace" font-size="11" letter-spacing="2" opacity=".88">CHAMBER 02 // TERMINAL BAY</text>
-    <g class="center-cue" transform="translate(838 36)">
+    <g transform="translate(838 36)">
+      <animate attributeName="opacity" values="0.5;0.5;1;1;0.5" keyTimes="0;0.45;0.58;0.88;1" dur="12s" repeatCount="indefinite"/>
       <rect x="0" y="0" width="190" height="26" rx="4" fill="#0a2b28" stroke="#6ee7b7" stroke-width="1.4" filter="url(#glow)"/>
       <text x="95" y="16.5" fill="#d7b35c" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" text-anchor="middle">&gt; BACK TO WORK...</text>
     </g>
@@ -187,35 +151,43 @@
     </g>
     <rect x="12" y="230" width="1076" height="70" fill="url(#mist)"/>
 
-    <!-- REAR-VIEW CHAPTER MASTER MARCHING FORWARD INTO THE TERMINALS (homage to original photo) -->
-    <g class="march-root">
-      <ellipse cx="0" cy="272" rx="48" ry="8" fill="#000" opacity=".6"/>
-      <g class="march-l" stroke="#02050b" stroke-width="2" stroke-linejoin="round">
-        <path d="M-30 206 L-8 206 L-10 252 L-36 252 Z" fill="url(#gravisDark)"/>
-        <path d="M-38 248 L-8 248 L-6 272 L-40 272 Z" fill="#071b48" stroke="#d7b35c" stroke-width="1.5"/>
+    <!-- REAR-VIEW CHAPTER MASTER MARCHING FORWARD INTO THE TERMINALS (pure SMIL, unclipped) -->
+    <g transform="translate(550 22)">
+      <animateTransform attributeName="transform" type="translate" values="550 22; 550 18; 550 -4; 550 -4; 550 -6; 550 -6" keyTimes="0;0.1;0.58;0.88;0.96;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;1;1;0;0" keyTimes="0;0.1;0.58;0.88;0.96;1" dur="12s" repeatCount="indefinite"/>
+      <g transform="scale(1.06)">
+        <animateTransform attributeName="transform" type="scale" values="1.06;1.04;0.88;0.88;0.86;0.86" keyTimes="0;0.1;0.58;0.88;0.96;1" dur="12s" repeatCount="indefinite"/>
+        <ellipse cx="0" cy="272" rx="48" ry="8" fill="#000" opacity=".6"/>
+        <g stroke="#02050b" stroke-width="2" stroke-linejoin="round">
+          <animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="0.9s" repeatCount="indefinite"/>
+          <path d="M-30 206 L-8 206 L-10 252 L-36 252 Z" fill="url(#gravisDark)"/>
+          <path d="M-38 248 L-8 248 L-6 272 L-40 272 Z" fill="#071b48" stroke="#d7b35c" stroke-width="1.5"/>
+        </g>
+        <g stroke="#02050b" stroke-width="2" stroke-linejoin="round">
+          <animateTransform attributeName="transform" type="translate" values="0 -8; 0 0; 0 -8" dur="0.9s" repeatCount="indefinite"/>
+          <path d="M8 206 L30 206 L36 252 L10 252 Z" fill="url(#gravisDark)"/>
+          <path d="M8 248 L38 248 L40 272 L6 272 Z" fill="#071b48" stroke="#d7b35c" stroke-width="1.5"/>
+        </g>
+        <!-- Flowing crimson cape -->
+        <g>
+          <animateTransform attributeName="transform" type="skewX" values="-1.8;1.8;-1.8" dur="1.8s" repeatCount="indefinite"/>
+          <path d="M-40 152 L-52 254 L0 262 L52 254 L40 152 Z" fill="url(#crimsonCape)" stroke="#d7b35c" stroke-width="1.8" stroke-linejoin="round"/>
+        </g>
+        <!-- Pauldrons & Gauntlets -->
+        <path d="M-34 140 C-56 136 -66 152 -62 176 L-34 176 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.5"/>
+        <path d="M34 140 C56 136 66 152 62 176 L34 176 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.5"/>
+        <path d="M-64 176 L-42 176 L-40 216 L-66 214 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2"/>
+        <path d="M42 176 L64 176 L66 214 L40 216 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2"/>
+        <!-- Dorsal Power Pack with twin exhaust vents & Ultima crest -->
+        <path d="M-26 134 H26 L22 192 H-22 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="-26" cy="144" r="10" fill="#07152d" stroke="#d7b35c" stroke-width="2"/>
+        <circle cx="26" cy="144" r="10" fill="#07152d" stroke="#d7b35c" stroke-width="2"/>
+        <circle cx="0" cy="160" r="11" fill="#07152d" stroke="#d7b35c" stroke-width="1.8"/>
+        <path d="M-5 156 A5 5 0 1 1 5 156 M-6 163 H-2 M2 163 H6" fill="none" stroke="#f4ead5" stroke-width="1.6"/>
+        <!-- Iron Halo & back of Hrithik's dark hair -->
+        <path d="M-28 116 A30 30 0 0 1 28 116" fill="none" stroke="url(#goldTrim)" stroke-width="3" filter="url(#glow)"/>
+        <path d="M-15 114 C-17 98 -12 86 0 86 C12 86 17 98 15 114 L12 132 H-12 Z" fill="#111318" stroke="#02050b" stroke-width="1"/>
       </g>
-      <g class="march-r" stroke="#02050b" stroke-width="2" stroke-linejoin="round">
-        <path d="M8 206 L30 206 L36 252 L10 252 Z" fill="url(#gravisDark)"/>
-        <path d="M8 248 L38 248 L40 272 L6 272 Z" fill="#071b48" stroke="#d7b35c" stroke-width="1.5"/>
-      </g>
-      <!-- Flowing crimson cape -->
-      <g class="march-cape">
-        <path d="M-40 152 L-52 254 L0 262 L52 254 L40 152 Z" fill="url(#crimsonCape)" stroke="#d7b35c" stroke-width="1.8" stroke-linejoin="round"/>
-      </g>
-      <!-- Pauldrons & Gauntlets -->
-      <path d="M-34 140 C-56 136 -66 152 -62 176 L-34 176 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.5"/>
-      <path d="M34 140 C56 136 66 152 62 176 L34 176 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.5"/>
-      <path d="M-64 176 L-42 176 L-40 216 L-66 214 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2"/>
-      <path d="M42 176 L64 176 L66 214 L40 216 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2"/>
-      <!-- Dorsal Power Pack with twin exhaust vents & Ultima crest -->
-      <path d="M-26 134 H26 L22 192 H-22 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2" stroke-linejoin="round"/>
-      <circle cx="-26" cy="144" r="10" fill="#07152d" stroke="#d7b35c" stroke-width="2"/>
-      <circle cx="26" cy="144" r="10" fill="#07152d" stroke="#d7b35c" stroke-width="2"/>
-      <circle cx="0" cy="160" r="11" fill="#07152d" stroke="#d7b35c" stroke-width="1.8"/>
-      <path d="M-5 156 A5 5 0 1 1 5 156 M-6 163 H-2 M2 163 H6" fill="none" stroke="#f4ead5" stroke-width="1.6"/>
-      <!-- Iron Halo & back of Hrithik's dark hair -->
-      <path d="M-28 116 A30 30 0 0 1 28 116" fill="none" stroke="url(#goldTrim)" stroke-width="3" filter="url(#glow)"/>
-      <path d="M-15 114 C-17 98 -12 86 0 86 C12 86 17 98 15 114 L12 132 H-12 Z" fill="#111318" stroke="#02050b" stroke-width="1"/>
     </g>
 
     <!-- Bottom status caption -->

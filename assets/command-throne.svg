@@ -59,73 +59,6 @@
     <clipPath id="innerFrame">
       <rect x="12" y="12" width="1076" height="396" rx="12"/>
     </clipPath>
-    <style>
-      /* Phase 1 (0–36%): Chapter Master walks in from left aisle and climbs dais */
-      .cm-walk { animation: walk-in 14s cubic-bezier(.4, 0, .2, 1) infinite; }
-      .walk-leg-l { transform-box: fill-box; transform-origin: 50% 0%; animation: stride-l 0.9s ease-in-out infinite; }
-      .walk-leg-r { transform-box: fill-box; transform-origin: 50% 0%; animation: stride-r 0.9s ease-in-out infinite; }
-      .walk-arm-l { transform-box: fill-box; transform-origin: 85% 15%; animation: swing-l 0.9s ease-in-out infinite; }
-      .walk-arm-r { transform-box: fill-box; transform-origin: 15% 15%; animation: swing-r 0.9s ease-in-out infinite; }
-
-      /* Phase 2 (34–100%): Settles cleanly into true seated pose on the command throne */
-      .cm-seated { animation: seat-hold 14s cubic-bezier(.4, 0, .2, 1) infinite; }
-      .seated-torso { transform-box: fill-box; transform-origin: center bottom; animation: seated-breathe 3.6s ease-in-out infinite; }
-      .throne-surge { animation: throne-power 14s ease-in-out infinite; }
-
-      @keyframes walk-in {
-        0%      { opacity: 0; transform: translate(300px, 52px) scale(0.96); }
-        5%      { opacity: 1; transform: translate(328px, 50px) scale(0.97); }
-        16%     { opacity: 1; transform: translate(414px, 44px) scale(0.99); }
-        26%     { opacity: 1; transform: translate(496px, 28px) scale(1); }
-        34%     { opacity: 1; transform: translate(550px, 2px) scale(1); }
-        38%     { opacity: 0; transform: translate(550px, 4px) scale(1); }
-        100%    { opacity: 0; transform: translate(550px, 4px) scale(1); }
-      }
-
-      @keyframes stride-l {
-        0%, 100% { transform: rotate(-10deg); }
-        50%      { transform: rotate(10deg); }
-      }
-      @keyframes stride-r {
-        0%, 100% { transform: rotate(10deg); }
-        50%      { transform: rotate(-10deg); }
-      }
-      @keyframes swing-l {
-        0%, 100% { transform: rotate(7deg); }
-        50%      { transform: rotate(-7deg); }
-      }
-      @keyframes swing-r {
-        0%, 100% { transform: rotate(-7deg); }
-        50%      { transform: rotate(7deg); }
-      }
-
-      @keyframes seat-hold {
-        0%, 34% { opacity: 0; transform: translate(550px, -6px); }
-        38%     { opacity: 1; transform: translate(550px, -4px); }
-        43%     { opacity: 1; transform: translate(550px, 8px); }
-        93%     { opacity: 1; transform: translate(550px, 8px); }
-        98%, 100%{ opacity: 0; transform: translate(550px, 4px); }
-      }
-
-      @keyframes seated-breathe {
-        0%, 100% { transform: translateY(0px); }
-        50%      { transform: translateY(-1.8px); }
-      }
-
-      @keyframes throne-power {
-        0%, 36% { opacity: 0.5; }
-        43%, 92%{ opacity: 1; }
-        98%, 100%{ opacity: 0.5; }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        .cm-walk, .walk-leg-l, .walk-leg-r, .walk-arm-l, .walk-arm-r, .cm-seated, .seated-torso, .throne-surge {
-          animation: none !important;
-        }
-        .cm-walk { opacity: 0; }
-        .cm-seated { opacity: 1; transform: translate(550px, 8px); }
-      }
-    </style>
   </defs>
 
   <!-- Outer frame -->
@@ -187,7 +120,9 @@
       <polygon points="390,338 710,338 732,358 368,358" fill="#0a1b38"/>
       <polygon points="426,318 674,318 694,338 406,338" fill="#0d2247" stroke="#d7b35c" stroke-opacity=".75"/>
     </g>
-    <rect x="372" y="356" width="356" height="3" rx="1.5" fill="url(#floorGlow)" filter="url(#softGlow)" class="throne-surge"/>
+    <rect x="372" y="356" width="356" height="3" rx="1.5" fill="url(#floorGlow)" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="0.45;0.45;1;1;0.45;0.45" keyTimes="0;0.36;0.43;0.92;0.98;1" dur="14s" repeatCount="indefinite"/>
+    </rect>
     <path d="M478 378 L496 358 L510 338 M622 378 L604 358 L590 338" fill="none" stroke="#d7b35c" stroke-width="2" stroke-opacity=".75"/>
 
     <!-- LEFT TERMINAL BANK -->
@@ -300,7 +235,9 @@
       <path d="M0 104 L-40 154 L-44 264 L44 264 L40 154 Z" fill="url(#crimsonSeat)" stroke="#d7b35c" stroke-width="1.5"/>
       <path d="M0 104 V264 M-40 174 L0 152 L40 174 M-42 214 L0 194 L42 214" fill="none" stroke="#d7b35c" stroke-opacity=".65" stroke-width="1.4"/>
       <polygon points="0,132 12,150 0,168 -12,150" fill="#07152d" stroke="#d7b35c" stroke-width="1.8"/>
-      <circle cx="0" cy="150" r="4" fill="#8eb8ff" filter="url(#softGlow)" class="throne-surge"/>
+      <circle cx="0" cy="150" r="4" fill="#8eb8ff" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.45;0.45;1;1;0.45;0.45" keyTimes="0;0.36;0.43;0.92;0.98;1" dur="14s" repeatCount="indefinite"/>
+      </circle>
 
       <polygon points="-58,262 58,262 74,288 -74,288" fill="url(#crimsonSeat)" stroke="#d7b35c" stroke-width="1.6"/>
       <rect x="-78" y="288" width="156" height="30" rx="3" fill="#07152d" stroke="#3976d6" stroke-width="2"/>
@@ -308,22 +245,30 @@
 
       <path d="M-94 220 L-56 232 L-56 314 L-90 314 L-98 246 Z" fill="url(#steel)" stroke="#d7b35c" stroke-width="1.8" stroke-linejoin="round"/>
       <path d="M94 220 L56 232 L56 314 L90 314 L98 246 Z" fill="url(#steel)" stroke="#d7b35c" stroke-width="1.8" stroke-linejoin="round"/>
-      <rect x="-88" y="232" width="24" height="5" rx="2" fill="#8eb8ff" filter="url(#softGlow)" class="throne-surge"/>
-      <rect x="64" y="232" width="24" height="5" rx="2" fill="#8eb8ff" filter="url(#softGlow)" class="throne-surge"/>
+      <rect x="-88" y="232" width="24" height="5" rx="2" fill="#8eb8ff" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.45;0.45;1;1;0.45;0.45" keyTimes="0;0.36;0.43;0.92;0.98;1" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="64" y="232" width="24" height="5" rx="2" fill="#8eb8ff" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.45;0.45;1;1;0.45;0.45" keyTimes="0;0.36;0.43;0.92;0.98;1" dur="14s" repeatCount="indefinite"/>
+      </rect>
       <circle cx="-76" cy="254" r="3" fill="#e22d36"/>
       <circle cx="76" cy="254" r="3" fill="#d7b35c"/>
     </g>
 
-    <!-- PHASE 1: CHAPTER MASTER WALKING UP THE DAIS -->
-    <g class="cm-walk">
+    <!-- PHASE 1: CHAPTER MASTER WALKING UP THE DAIS (pure SMIL) -->
+    <g transform="translate(300 52)">
+      <animateTransform attributeName="transform" type="translate" values="300 52; 328 50; 414 44; 496 28; 550 2; 550 4; 550 4" keyTimes="0;0.05;0.16;0.26;0.34;0.38;1" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;1;1;1;0;0" keyTimes="0;0.05;0.16;0.26;0.34;0.38;1" dur="14s" repeatCount="indefinite"/>
       <ellipse cx="0" cy="316" rx="44" ry="7" fill="#000" opacity=".55"/>
       <path d="M-44 186 L-56 288 L0 296 L56 288 L44 186 Z" fill="url(#crimsonSeat)" stroke="#d7b35c" stroke-width="1.8" stroke-linejoin="round"/>
-      <g class="walk-leg-l" stroke="#02050b" stroke-width="2" stroke-linejoin="round">
+      <g stroke="#02050b" stroke-width="2" stroke-linejoin="round">
+        <animateTransform attributeName="transform" type="rotate" values="-11 -18 246;11 -18 246;-11 -18 246" dur="0.9s" repeatCount="indefinite"/>
         <path d="M-28 246 L-8 246 L-10 294 L-34 294 Z" fill="url(#gravisBlue)"/>
         <polygon points="-29,264 -10,264 -13,276 -26,276" fill="url(#goldTrim)"/>
         <path d="M-36 290 L-8 290 L-5 314 L-40 314 Z" fill="#071b48" stroke="#d7b35c" stroke-width="1.4"/>
       </g>
-      <g class="walk-leg-r" stroke="#02050b" stroke-width="2" stroke-linejoin="round">
+      <g stroke="#02050b" stroke-width="2" stroke-linejoin="round">
+        <animateTransform attributeName="transform" type="rotate" values="11 18 246;-11 18 246;11 18 246" dur="0.9s" repeatCount="indefinite"/>
         <path d="M8 246 L28 246 L34 294 L10 294 Z" fill="url(#gravisBlue)"/>
         <polygon points="10,264 29,264 26,276 13,276" fill="url(#goldTrim)"/>
         <path d="M8 290 L36 290 L40 314 L5 314 Z" fill="#071b48" stroke="#d7b35c" stroke-width="1.4"/>
@@ -339,11 +284,13 @@
       <path d="M-11 248 H11 L9 278 L0 284 L-9 278 Z" fill="url(#crimsonSeat)" stroke="#d7b35c" stroke-width="1.4"/>
       <path d="M-32 182 C-54 178 -66 192 -64 216 L-34 218 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.6"/>
       <path d="M32 182 C54 178 66 192 64 216 L34 218 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.6"/>
-      <g class="walk-arm-l">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="8 -44 214;-8 -44 214;8 -44 214" dur="0.9s" repeatCount="indefinite"/>
         <path d="M-54 214 L-38 214 L-40 240 L-60 238 Z" fill="url(#gravisBlue)" stroke="#02050b" stroke-width="1.8"/>
         <path d="M-66 232 L-40 230 L-38 258 L-68 256 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.2"/>
       </g>
-      <g class="walk-arm-r">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-8 44 214;8 44 214;-8 44 214" dur="0.9s" repeatCount="indefinite"/>
         <path d="M38 214 L54 214 L60 238 L40 240 Z" fill="url(#gravisBlue)" stroke="#02050b" stroke-width="1.8"/>
         <path d="M40 230 L66 232 L68 256 L38 258 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.2"/>
       </g>
@@ -363,8 +310,10 @@
       </g>
     </g>
 
-    <!-- PHASE 2: TRUE SEATED POSE ON THE COMMAND THRONE -->
-    <g class="cm-seated">
+    <!-- PHASE 2: TRUE SEATED POSE ON THE COMMAND THRONE (pure SMIL) -->
+    <g transform="translate(550 8)" opacity="0">
+      <animateTransform attributeName="transform" type="translate" values="550 -6; 550 -6; 550 -4; 550 8; 550 8; 550 4; 550 4" keyTimes="0;0.34;0.38;0.43;0.93;0.98;1" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;1;1;0;0" keyTimes="0;0.34;0.38;0.43;0.93;0.98;1" dur="14s" repeatCount="indefinite"/>
       <path d="M-46 196 L-54 274 L0 280 L54 274 L46 196 Z" fill="url(#crimsonSeat)" stroke="#d7b35c" stroke-width="1.6" stroke-linejoin="round"/>
       <!-- Bent seated legs: wide-set foreshortened thighs + golden kneepads + shins planted on top dais step -->
       <g stroke="#02050b" stroke-width="2" stroke-linejoin="round">
@@ -378,7 +327,8 @@
         <path d="M18 298 L54 298 L57 316 L15 316 Z" fill="#071b48" stroke="#d7b35c" stroke-width="1.6"/>
       </g>
 
-      <g class="seated-torso">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1.8; 0 0" dur="3.6s" repeatCount="indefinite"/>
         <g filter="url(#softGlow)">
           <path d="M-28 158 A30 30 0 0 1 28 158" fill="none" stroke="url(#goldTrim)" stroke-width="3.2"/>
           <path d="M0 116 V127 M-15 120 L-10 130 M15 120 L10 130 M-27 132 L-19 139 M27 132 L19 139 M-33 147 L-24 150 M33 147 L24 150" stroke="#fff1a8" stroke-width="2" stroke-linecap="round"/>
