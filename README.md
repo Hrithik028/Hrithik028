@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/command-throne.svg" width="100%" alt="A gothic Data Forge command throne on a stepped dais surrounded by glowing terminal screens" />
+  <img src="./assets/command-throne.svg" width="100%" alt="A gothic Data Forge command throne surrounded by glowing terminal screens, as a Chapter Master in cobalt-and-gold Marneus Calgar armor resembling Hrithik strides up the dais and takes his seat" />
 </p>
 
 <p align="center">
