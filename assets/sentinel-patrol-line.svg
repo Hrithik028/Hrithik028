@@ -50,54 +50,6 @@
       <feGaussianBlur stdDeviation="2.4" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <style>
-      .shuttle { animation: travel 14s cubic-bezier(.45,0,.55,1) infinite alternate; }
-      .marine-footwork { animation: marine-footwork 1.2s ease-in-out infinite; }
-      .ork-footwork { animation: ork-footwork 1.2s ease-in-out infinite; }
-      .marine-sword { transform-box: fill-box; transform-origin: 0% 100%; animation: marine-strike 1.2s cubic-bezier(.4,0,.2,1) infinite; }
-      .ork-sword { transform-box: fill-box; transform-origin: 100% 100%; animation: ork-strike 1.2s cubic-bezier(.4,0,.2,1) infinite; }
-      .marine-guard { transform-box: fill-box; transform-origin: 100% 30%; animation: marine-guard 1.2s ease-in-out infinite; }
-      .ork-guard { transform-box: fill-box; transform-origin: 0% 30%; animation: ork-guard 1.2s ease-in-out infinite; }
-      .impact, .spark { transform-box: fill-box; transform-origin: center; animation: impact 1.2s ease-out infinite; }
-
-      @keyframes travel {
-        from { transform: translateX(18px); }
-        to { transform: translateX(958px); }
-      }
-      @keyframes marine-footwork {
-        0%,100% { transform: translate(-1px,1px) rotate(-1deg); }
-        34%,48% { transform: translate(4px,-1px) rotate(2deg); }
-        62% { transform: translate(0,1px) rotate(-1deg); }
-      }
-      @keyframes ork-footwork {
-        0%,100% { transform: translate(1px,1px) rotate(1deg); }
-        34%,48% { transform: translate(-4px,-1px) rotate(-2deg); }
-        62% { transform: translate(0,1px) rotate(1deg); }
-      }
-      @keyframes marine-strike {
-        0%,14% { transform: rotate(-28deg); }
-        35%,47% { transform: rotate(0deg); }
-        58% { transform: rotate(-8deg); }
-        76%,100% { transform: rotate(-28deg); }
-      }
-      @keyframes ork-strike {
-        0%,14% { transform: rotate(28deg); }
-        35%,47% { transform: rotate(0deg); }
-        58% { transform: rotate(8deg); }
-        76%,100% { transform: rotate(28deg); }
-      }
-      @keyframes marine-guard { 0%,100% { transform: rotate(5deg); } 38%,50% { transform: rotate(-9deg); } }
-      @keyframes ork-guard { 0%,100% { transform: rotate(-5deg); } 38%,50% { transform: rotate(9deg); } }
-      @keyframes impact {
-        0%,33% { opacity: 0; transform: scale(.25) rotate(0deg); }
-        39% { opacity: 1; transform: scale(1.2) rotate(15deg); }
-        56%,100% { opacity: 0; transform: scale(.45) rotate(42deg); }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .shuttle, .marine-footwork, .ork-footwork, .marine-sword, .ork-sword, .marine-guard, .ork-guard, .impact, .spark { animation: none !important; }
-        .shuttle { transform: translateX(488px); }
-      }
-    </style>
   </defs>
 
   <rect width="1200" height="150" fill="#02050b" fill-opacity="0"/>
@@ -110,12 +62,14 @@
   <path d="M60 108v24m1080-24v24" stroke="#d7b35c" stroke-width="2" opacity=".6"/>
   <path d="M81 115h43v10H81l10-5zm1038 0h-43v10h43l-10-5z" fill="#d7b35c" opacity=".5"/>
 
-  <g class="shuttle">
+  <g transform="translate(18 0)">
+    <animateTransform attributeName="transform" type="translate" values="18 0;958 0;18 0" keyTimes="0;0.5;1" dur="28s" repeatCount="indefinite"/>
     <ellipse cx="111" cy="122" rx="108" ry="7" fill="#000" opacity=".55"/>
 
     <!-- Marine body; all weapon motion is isolated at the hand pivot -->
     <g transform="translate(55 15)">
-      <g class="marine-footwork" stroke="#02050b" stroke-width="2.4" stroke-linejoin="round">
+      <g stroke="#02050b" stroke-width="2.4" stroke-linejoin="round">
+        <animateTransform attributeName="transform" type="translate" values="-1 1;4 -1;4 -1;0 1;-1 1" keyTimes="0;0.34;0.48;0.62;1" dur="1.2s" repeatCount="indefinite"/>
         <path d="M-13 67L2 68 0 96-19 96Z" fill="url(#blue)"/>
         <path d="M-20 92H1L6 105H-25Z" fill="#071b48"/>
         <path d="M10 68L25 65 31 94 13 97Z" fill="url(#blue)"/>
@@ -133,14 +87,16 @@
       </g>
 
       <g transform="translate(39 62)">
-        <g class="marine-sword" stroke-linejoin="round">
+        <g stroke-linejoin="round">
+          <animateTransform attributeName="transform" type="rotate" values="-28 0 0;-28 0 0;0 0 0;0 0 0;-8 0 0;-28 0 0;-28 0 0" keyTimes="0;0.14;0.35;0.47;0.58;0.76;1" dur="1.2s" repeatCount="indefinite"/>
           <path d="M-4 4L5-4 12 3 3 11Z" fill="#0a245d" stroke="#02050b" stroke-width="2"/>
           <path d="M1-2L8 5" stroke="#d7b35c" stroke-width="4"/>
           <path d="M5 0L51-42 58-46 54-38 10 7Z" fill="url(#powerBlade)" stroke="#8eb8ff" stroke-width="2" filter="url(#softGlow)"/>
           <path d="M13-4L50-38" stroke="#ffffff" stroke-width="1.3" opacity=".9"/>
         </g>
       </g>
-      <g class="marine-guard" stroke="#02050b" stroke-width="2.3" stroke-linejoin="round">
+      <g stroke="#02050b" stroke-width="2.3" stroke-linejoin="round">
+        <animateTransform attributeName="transform" type="rotate" values="5 40 50;-9 40 50;-9 40 50;5 40 50" keyTimes="0;0.38;0.5;1" dur="1.2s" repeatCount="indefinite"/>
         <path d="M28 40L42 45 50 67 39 72 19 51Z" fill="url(#blue)"/>
         <path d="M40 65L50 62 57 73 46 78Z" fill="#0a245d"/>
       </g>
@@ -148,7 +104,8 @@
 
     <!-- Ork body with a heavy scrap-metal sword -->
     <g transform="translate(170 20)">
-      <g class="ork-footwork" stroke="#090b08" stroke-width="2.4" stroke-linejoin="round">
+      <g stroke="#090b08" stroke-width="2.4" stroke-linejoin="round">
+        <animateTransform attributeName="transform" type="translate" values="1 1;-4 -1;-4 -1;0 1;1 1" keyTimes="0;0.34;0.48;0.62;1" dur="1.2s" repeatCount="indefinite"/>
         <path d="M-23 62L-8 64-11 91-29 91Z" fill="#3b4a22"/>
         <path d="M-30 87L-9 88-5 100H-35Z" fill="#211b13"/>
         <path d="M4 64L19 61 25 89 8 93Z" fill="#3b4a22"/>
@@ -166,7 +123,8 @@
       </g>
 
       <g transform="translate(-41 59)">
-        <g class="ork-sword" stroke-linejoin="round">
+        <g stroke-linejoin="round">
+          <animateTransform attributeName="transform" type="rotate" values="28 0 0;28 0 0;0 0 0;0 0 0;8 0 0;28 0 0;28 0 0" keyTimes="0;0.14;0.35;0.47;0.58;0.76;1" dur="1.2s" repeatCount="indefinite"/>
           <path d="M-5-3L4 5-3 13-12 5Z" fill="#46261b" stroke="#090b08" stroke-width="2"/>
           <path d="M-10 1L-3 8" stroke="#a51e2e" stroke-width="4"/>
           <path d="M-7 2L-52-38-60-43-55-33-13 10Z" fill="url(#scrap)" stroke="#e05a38" stroke-width="2.4" filter="url(#softGlow)"/>
@@ -175,7 +133,8 @@
           <path d="M-52-38L-64-33-58-45Z" fill="#b9c0c5" stroke="#171a1d" stroke-width="2"/>
         </g>
       </g>
-      <g class="ork-guard" stroke="#090b08" stroke-width="2.3" stroke-linejoin="round">
+      <g stroke="#090b08" stroke-width="2.3" stroke-linejoin="round">
+        <animateTransform attributeName="transform" type="rotate" values="-5 -40 50;9 -40 50;9 -40 50;-5 -40 50" keyTimes="0;0.38;0.5;1" dur="1.2s" repeatCount="indefinite"/>
         <path d="M-28 39L-43 46-52 68-41 74-18 51Z" fill="url(#green)"/>
         <path d="M-45 65L-55 61-62 72-51 78Z" fill="url(#scrap)"/>
       </g>
@@ -183,10 +142,14 @@
 
     <!-- Precisely timed contact point -->
     <g transform="translate(108 68)">
-      <circle class="impact" r="13" fill="none" stroke="#fff0a3" stroke-width="2"/>
-      <g class="spark" fill="#ffe07a" filter="url(#impactGlow)">
-        <path d="M0-4L3-18 6-5 16-12 8-1 20 3 7 5 12 16 2 8-3 20-5 7-17 14-9 3-21 0-7-3-13-14-2-8Z"/>
-        <circle cx="-18" cy="-11" r="2"/><circle cx="19" cy="-8" r="1.8"/><circle cx="16" cy="14" r="1.6"/>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.33;0.39;0.56;1" dur="1.2s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="scale" values="0.25;0.25;1.2;0.45;0.45" keyTimes="0;0.33;0.39;0.56;1" dur="1.2s" repeatCount="indefinite"/>
+        <circle r="13" fill="none" stroke="#fff0a3" stroke-width="2"/>
+        <g fill="#ffe07a" filter="url(#impactGlow)">
+          <path d="M0-4L3-18 6-5 16-12 8-1 20 3 7 5 12 16 2 8-3 20-5 7-17 14-9 3-21 0-7-3-13-14-2-8Z"/>
+          <circle cx="-18" cy="-11" r="2"/><circle cx="19" cy="-8" r="1.8"/><circle cx="16" cy="14" r="1.6"/>
+        </g>
       </g>
     </g>
   </g>
