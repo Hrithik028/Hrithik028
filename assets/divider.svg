@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="24" viewBox="0 0 1100 24" role="img" aria-labelledby="title desc">
+  <title id="title">Data Forge section divider</title>
+  <desc id="desc">A slim horizontal steel-blue and gold divider with an animated scan-line glow sweeping across the rail.</desc>
+  <defs>
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3976d6" stop-opacity="0"/>
+      <stop offset=".12" stop-color="#234d99" stop-opacity=".85"/>
+      <stop offset=".5" stop-color="#d7b35c" stop-opacity=".75"/>
+      <stop offset=".88" stop-color="#234d99" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#3976d6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3976d6" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#8eb8ff" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#d7b35c" stop-opacity="1"/>
+      <stop offset=".65" stop-color="#8eb8ff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#3976d6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="railClip">
+      <rect x="24" y="8" width="1052" height="8"/>
+    </clipPath>
+    <filter id="scanGlow" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="24" y="11" width="1052" height="2" rx="1" fill="url(#rail)"/>
+  <g clip-path="url(#railClip)">
+    <rect x="-240" y="10" width="240" height="4" rx="2" fill="url(#scanSweep)" filter="url(#scanGlow)">
+      <animate attributeName="x" values="-240;1100" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Gold end-ticks and center diamond -->
+  <path d="M40 7v10M1060 7v10" stroke="#d7b35c" stroke-width="2" stroke-opacity=".75"/>
+  <polygon points="550,6 556,12 550,18 544,12" fill="#07152d" stroke="#d7b35c" stroke-width="1.5"/>
+  <circle cx="550" cy="12" r="2" fill="#8eb8ff"/>
+</svg>

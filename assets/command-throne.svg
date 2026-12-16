@@ -1,0 +1,458 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">The Data Forge Command Throne — Chapter Master Enthroned</title>
+  <desc id="desc">A gothic command throne on a stepped dais inside a vaulted navy chamber flanked by glowing terminal screens, as a Chapter Master in Marneus Calgar cobalt-and-gold power armor with Hrithik's likeness strides up the dais and takes his seat on the throne with gauntlets resting on the armrests.</desc>
+  <defs>
+    <linearGradient id="chamberBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#02050b"/>
+      <stop offset=".55" stop-color="#07152d"/>
+      <stop offset="1" stop-color="#02050b"/>
+    </linearGradient>
+    <radialGradient id="throneAura" cx="50%" cy="46%" r="42%">
+      <stop offset="0" stop-color="#3976d6" stop-opacity=".42"/>
+      <stop offset=".5" stop-color="#123e8f" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#02050b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3976d6"/>
+      <stop offset=".45" stop-color="#123e8f"/>
+      <stop offset="1" stop-color="#07152d"/>
+    </linearGradient>
+    <linearGradient id="gravisBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b94f2"/>
+      <stop offset=".45" stop-color="#164ba8"/>
+      <stop offset="1" stop-color="#071b48"/>
+    </linearGradient>
+    <linearGradient id="gravisDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d55b8"/>
+      <stop offset="1" stop-color="#051333"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff1a8"/>
+      <stop offset=".48" stop-color="#d7b35c"/>
+      <stop offset="1" stop-color="#72501f"/>
+    </linearGradient>
+    <linearGradient id="crimsonSeat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a82436"/>
+      <stop offset=".55" stop-color="#8b1e2d"/>
+      <stop offset="1" stop-color="#3f0b13"/>
+    </linearGradient>
+    <linearGradient id="skinTone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9936a"/>
+      <stop offset=".55" stop-color="#b47d56"/>
+      <stop offset="1" stop-color="#8f5d3c"/>
+    </linearGradient>
+    <linearGradient id="screenBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1b38"/>
+      <stop offset="1" stop-color="#02050b"/>
+    </linearGradient>
+    <linearGradient id="floorGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d7b35c" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#3976d6" stop-opacity=".75"/>
+      <stop offset=".5" stop-color="#d7b35c" stop-opacity=".95"/>
+      <stop offset=".75" stop-color="#3976d6" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#d7b35c" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="innerFrame">
+      <rect x="12" y="12" width="1076" height="396" rx="12"/>
+    </clipPath>
+    <style>
+      /* Phase 1 (0–36%): Chapter Master walks in from left aisle and climbs dais */
+      .cm-walk { animation: walk-in 14s cubic-bezier(.4, 0, .2, 1) infinite; }
+      .walk-leg-l { transform-box: fill-box; transform-origin: 50% 0%; animation: stride-l 0.9s ease-in-out infinite; }
+      .walk-leg-r { transform-box: fill-box; transform-origin: 50% 0%; animation: stride-r 0.9s ease-in-out infinite; }
+      .walk-arm-l { transform-box: fill-box; transform-origin: 85% 15%; animation: swing-l 0.9s ease-in-out infinite; }
+      .walk-arm-r { transform-box: fill-box; transform-origin: 15% 15%; animation: swing-r 0.9s ease-in-out infinite; }
+
+      /* Phase 2 (34–100%): Settles cleanly into true seated pose on the command throne */
+      .cm-seated { animation: seat-hold 14s cubic-bezier(.4, 0, .2, 1) infinite; }
+      .seated-torso { transform-box: fill-box; transform-origin: center bottom; animation: seated-breathe 3.6s ease-in-out infinite; }
+      .throne-surge { animation: throne-power 14s ease-in-out infinite; }
+
+      @keyframes walk-in {
+        0%      { opacity: 0; transform: translate(300px, 52px) scale(0.96); }
+        5%      { opacity: 1; transform: translate(328px, 50px) scale(0.97); }
+        16%     { opacity: 1; transform: translate(414px, 44px) scale(0.99); }
+        26%     { opacity: 1; transform: translate(496px, 28px) scale(1); }
+        34%     { opacity: 1; transform: translate(550px, 2px) scale(1); }
+        38%     { opacity: 0; transform: translate(550px, 4px) scale(1); }
+        100%    { opacity: 0; transform: translate(550px, 4px) scale(1); }
+      }
+
+      @keyframes stride-l {
+        0%, 100% { transform: rotate(-10deg); }
+        50%      { transform: rotate(10deg); }
+      }
+      @keyframes stride-r {
+        0%, 100% { transform: rotate(10deg); }
+        50%      { transform: rotate(-10deg); }
+      }
+      @keyframes swing-l {
+        0%, 100% { transform: rotate(7deg); }
+        50%      { transform: rotate(-7deg); }
+      }
+      @keyframes swing-r {
+        0%, 100% { transform: rotate(-7deg); }
+        50%      { transform: rotate(7deg); }
+      }
+
+      @keyframes seat-hold {
+        0%, 34% { opacity: 0; transform: translate(550px, -6px); }
+        38%     { opacity: 1; transform: translate(550px, -4px); }
+        43%     { opacity: 1; transform: translate(550px, 8px); }
+        93%     { opacity: 1; transform: translate(550px, 8px); }
+        98%, 100%{ opacity: 0; transform: translate(550px, 4px); }
+      }
+
+      @keyframes seated-breathe {
+        0%, 100% { transform: translateY(0px); }
+        50%      { transform: translateY(-1.8px); }
+      }
+
+      @keyframes throne-power {
+        0%, 36% { opacity: 0.5; }
+        43%, 92%{ opacity: 1; }
+        98%, 100%{ opacity: 0.5; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .cm-walk, .walk-leg-l, .walk-leg-r, .walk-arm-l, .walk-arm-r, .cm-seated, .seated-torso, .throne-surge {
+          animation: none !important;
+        }
+        .cm-walk { opacity: 0; }
+        .cm-seated { opacity: 1; transform: translate(550px, 8px); }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer frame -->
+  <rect width="1100" height="420" rx="18" fill="#02050b"/>
+  <rect x="1" y="1" width="1098" height="418" rx="17" fill="url(#chamberBg)" stroke="#d7b35c" stroke-opacity=".6" stroke-width="2"/>
+
+  <g clip-path="url(#innerFrame)">
+    <rect x="12" y="12" width="1076" height="396" fill="url(#throneAura)"/>
+
+    <!-- Vaulted gothic arches -->
+    <g fill="none" stroke="#1c3d7a" stroke-opacity=".55">
+      <path d="M550 32 C475 72 440 145 440 340 M550 32 C625 72 660 145 660 340" stroke-width="3"/>
+      <path d="M550 52 C490 88 462 152 462 340 M550 52 C610 88 638 152 638 340" stroke-width="1.5" stroke="#3976d6" stroke-opacity=".45"/>
+      <path d="M295 44 C235 88 212 160 212 348 M295 44 C355 88 378 160 378 348" stroke-width="2"/>
+      <path d="M805 44 C745 88 722 160 722 348 M805 44 C865 88 888 160 888 348" stroke-width="2"/>
+      <path d="M115 60 C72 104 54 170 54 352 M115 60 C158 104 176 170 176 352" stroke-width="1.5" stroke-opacity=".35"/>
+      <path d="M985 60 C942 104 924 170 924 352 M985 60 C1028 104 1046 170 1046 352" stroke-width="1.5" stroke-opacity=".35"/>
+    </g>
+
+    <!-- Stained-data rose behind throne -->
+    <g transform="translate(550 116)" opacity=".7">
+      <circle r="44" fill="#07152d" stroke="#d7b35c" stroke-width="1.5" stroke-opacity=".7"/>
+      <circle r="31" fill="none" stroke="#3976d6" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <path d="M0-44V44M-44 0H44M-31-31L31 31M31-31L-31 31" stroke="#3976d6" stroke-opacity=".4" stroke-width="1"/>
+      <polygon points="0,-20 14,0 0,20 -14,0" fill="#8b1e2d" stroke="#d7b35c" stroke-width="1.5"/>
+      <circle r="5" fill="#8eb8ff" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Gothic columns & beacons -->
+    <g fill="#050e20" stroke="#234d99" stroke-width="1.5">
+      <rect x="174" y="34" width="28" height="312"/>
+      <rect x="382" y="28" width="26" height="308"/>
+      <rect x="692" y="28" width="26" height="308"/>
+      <rect x="898" y="34" width="28" height="312"/>
+    </g>
+    <g fill="#d7b35c" opacity=".8">
+      <rect x="170" y="34" width="36" height="5" rx="1"/>
+      <rect x="378" y="28" width="34" height="5" rx="1"/>
+      <rect x="688" y="28" width="34" height="5" rx="1"/>
+      <rect x="894" y="34" width="36" height="5" rx="1"/>
+    </g>
+    <g fill="#e22d36" filter="url(#softGlow)">
+      <circle cx="395" cy="94" r="3.5"><animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/></circle>
+      <circle cx="705" cy="94" r="3.5"><animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" begin="1.3s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Floor & stepped obsidian dais -->
+    <path d="M12 342 H1088" stroke="#3976d6" stroke-opacity=".5" stroke-width="1.5"/>
+    <path d="M12 342 L12 408 L1088 408 L1088 342 Z" fill="#030812"/>
+    <g stroke="#234d99" stroke-opacity=".35" stroke-width="1">
+      <path d="M550 342 L550 408 M430 342 L350 408 M670 342 L750 408 M300 342 L150 408 M800 342 L950 408"/>
+      <path d="M12 364 H1088 M12 384 H1088"/>
+    </g>
+
+    <g stroke="#3976d6" stroke-width="1.5">
+      <polygon points="354,358 746,358 770,378 330,378" fill="#07152d"/>
+      <polygon points="390,338 710,338 732,358 368,358" fill="#0a1b38"/>
+      <polygon points="426,318 674,318 694,338 406,338" fill="#0d2247" stroke="#d7b35c" stroke-opacity=".75"/>
+    </g>
+    <rect x="372" y="356" width="356" height="3" rx="1.5" fill="url(#floorGlow)" filter="url(#softGlow)" class="throne-surge"/>
+    <path d="M478 378 L496 358 L510 338 M622 378 L604 358 L590 338" fill="none" stroke="#d7b35c" stroke-width="2" stroke-opacity=".75"/>
+
+    <!-- LEFT TERMINAL BANK -->
+    <g transform="translate(56 82)">
+      <rect width="174" height="96" rx="6" fill="url(#screenBg)" stroke="#3976d6" stroke-width="1.8"/>
+      <rect x="1" y="1" width="172" height="18" rx="5" fill="#0a1b38"/>
+      <text x="10" y="13" fill="#d7b35c" font-family="Consolas, monospace" font-size="9" letter-spacing="1.5">PIPELINE // SQL</text>
+      <circle cx="160" cy="10" r="3" fill="#8eb8ff"/>
+      <rect x="12" y="30" width="92" height="6" rx="2" fill="#3976d6"/>
+      <rect x="12" y="42" width="134" height="6" rx="2" fill="#8eb8ff" opacity=".8"/>
+      <rect x="12" y="54" width="68" height="6" rx="2" fill="#d7b35c" opacity=".85"/>
+      <rect x="12" y="66" width="114" height="6" rx="2" fill="#3976d6" opacity=".7"/>
+      <path d="M12 84 L38 78 L64 82 L94 74 L126 79 L160 71" fill="none" stroke="#d7b35c" stroke-width="1.6"/>
+      <rect x="10" y="24" width="154" height="2" fill="#8eb8ff" opacity=".35">
+        <animate attributeName="y" values="24;88;24" dur="5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <g transform="translate(46 200)">
+      <polygon points="0,12 198,0 198,132 0,144" fill="url(#screenBg)" stroke="#d7b35c" stroke-opacity=".75" stroke-width="1.8"/>
+      <polygon points="8,20 190,9 190,30 8,40" fill="#0d2247"/>
+      <text x="18" y="32" fill="#d7b35c" font-family="Consolas, monospace" font-size="10" letter-spacing="1.5">TELEMETRY NODE 01</text>
+      <g font-family="Consolas, monospace" font-size="9" fill="#8eb8ff">
+        <text x="18" y="58">&gt; SELECT * FROM forge</text>
+        <text x="18" y="74" fill="#b8c6dd">&gt; ROWS VERIFIED: 100%</text>
+        <text x="18" y="90" fill="#d7b35c">&gt; SCHEMA: STAR_GOLD</text>
+        <text x="18" y="106" fill="#8eb8ff">&gt; STATUS: NOMINAL</text>
+      </g>
+      <rect x="128" y="98" width="6" height="10" fill="#d7b35c">
+        <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+      <path d="M40 142 L32 160 H174 L166 134" fill="#07152d" stroke="#234d99" stroke-width="1.5"/>
+    </g>
+
+    <g transform="translate(262 184)">
+      <rect width="114" height="122" rx="6" fill="url(#screenBg)" stroke="#3976d6" stroke-width="1.6"/>
+      <text x="10" y="18" fill="#8eb8ff" font-family="Consolas, monospace" font-size="9" letter-spacing="1">METRICS</text>
+      <path d="M10 24 H104" stroke="#3976d6" stroke-opacity=".5"/>
+      <rect x="16" y="70" width="12" height="36" rx="2" fill="#3976d6"/>
+      <rect x="34" y="54" width="12" height="52" rx="2" fill="#8eb8ff"/>
+      <rect x="52" y="62" width="12" height="44" rx="2" fill="#d7b35c"/>
+      <rect x="70" y="42" width="12" height="64" rx="2" fill="#3976d6"/>
+      <rect x="88" y="48" width="12" height="58" rx="2" fill="#8b1e2d"/>
+      <path d="M57 122 V150" stroke="#234d99" stroke-width="4"/>
+    </g>
+
+    <!-- RIGHT TERMINAL BANK -->
+    <g transform="translate(870 82)">
+      <rect width="174" height="96" rx="6" fill="url(#screenBg)" stroke="#3976d6" stroke-width="1.8"/>
+      <rect x="1" y="1" width="172" height="18" rx="5" fill="#0a1b38"/>
+      <text x="10" y="13" fill="#d7b35c" font-family="Consolas, monospace" font-size="9" letter-spacing="1.5">SENTINEL // CI</text>
+      <circle cx="160" cy="10" r="3" fill="#e22d36">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <g stroke="#3976d6" stroke-width="1.2">
+        <line x1="34" y1="44" x2="86" y2="38"/>
+        <line x1="86" y1="38" x2="140" y2="52"/>
+        <line x1="34" y1="44" x2="64" y2="76"/>
+        <line x1="64" y1="76" x2="140" y2="52"/>
+        <line x1="86" y1="38" x2="112" y2="78"/>
+      </g>
+      <circle cx="34" cy="44" r="5" fill="#8eb8ff"/>
+      <circle cx="86" cy="38" r="6" fill="#d7b35c"/>
+      <circle cx="140" cy="52" r="5" fill="#8eb8ff"/>
+      <circle cx="64" cy="76" r="4.5" fill="#3976d6"/>
+      <circle cx="112" cy="78" r="4.5" fill="#8b1e2d"/>
+      <rect x="10" y="24" width="154" height="2" fill="#d7b35c" opacity=".3">
+        <animate attributeName="y" values="88;24;88" dur="5.6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <g transform="translate(856 200)">
+      <polygon points="0,0 198,12 198,144 0,132" fill="url(#screenBg)" stroke="#d7b35c" stroke-opacity=".75" stroke-width="1.8"/>
+      <polygon points="8,9 190,20 190,40 8,30" fill="#0d2247"/>
+      <text x="18" y="26" fill="#d7b35c" font-family="Consolas, monospace" font-size="10" letter-spacing="1.5">DEPLOY NODE 02</text>
+      <g font-family="Consolas, monospace" font-size="9" fill="#8eb8ff">
+        <text x="18" y="54">&gt; GATE: DETERMINISTIC</text>
+        <text x="18" y="70" fill="#b8c6dd">&gt; TESTS: PASSING</text>
+        <text x="18" y="86" fill="#d7b35c">&gt; API: POSTGRESQL</text>
+        <text x="18" y="102" fill="#8eb8ff">&gt; BUILD: VERIFIED</text>
+      </g>
+      <rect x="130" y="94" width="6" height="10" fill="#8eb8ff">
+        <animate attributeName="opacity" values="1;0;1" dur="1.1s" begin="0.55s" repeatCount="indefinite"/>
+      </rect>
+      <path d="M32 134 L24 160 H166 L158 142" fill="#07152d" stroke="#234d99" stroke-width="1.5"/>
+    </g>
+
+    <g transform="translate(724 184)">
+      <rect width="114" height="122" rx="6" fill="url(#screenBg)" stroke="#3976d6" stroke-width="1.6"/>
+      <text x="10" y="18" fill="#8eb8ff" font-family="Consolas, monospace" font-size="9" letter-spacing="1">SYSTEMS</text>
+      <path d="M10 24 H104" stroke="#3976d6" stroke-opacity=".5"/>
+      <circle cx="57" cy="68" r="28" fill="none" stroke="#1c3d7a" stroke-width="6"/>
+      <path d="M57 40 A28 28 0 1 1 32 82" fill="none" stroke="#d7b35c" stroke-width="6" stroke-linecap="round"/>
+      <text x="57" y="72" fill="#f4ead5" font-family="Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">99%</text>
+      <path d="M57 122 V150" stroke="#234d99" stroke-width="4"/>
+    </g>
+
+    <g fill="none" stroke="#3976d6" stroke-opacity=".55" stroke-width="2">
+      <path d="M244 334 C295 340 330 344 380 344"/>
+      <path d="M856 334 C805 340 770 344 720 344"/>
+    </g>
+
+    <!-- CENTRAL GOTHIC COMMAND THRONE -->
+    <g transform="translate(550 0)">
+      <path d="M0 74 L-58 144 L-66 288 L66 288 L58 144 Z" fill="url(#steel)" stroke="url(#goldTrim)" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M-58 144 L-78 114 L-70 250 L-62 250 Z" fill="#0a1b38" stroke="#d7b35c" stroke-width="1.6"/>
+      <path d="M58 144 L78 114 L70 250 L62 250 Z" fill="#0a1b38" stroke="#d7b35c" stroke-width="1.6"/>
+      <path d="M0 60 L-9 80 L0 90 L9 80 Z" fill="url(#goldTrim)" filter="url(#softGlow)"/>
+
+      <path d="M0 104 L-40 154 L-44 264 L44 264 L40 154 Z" fill="url(#crimsonSeat)" stroke="#d7b35c" stroke-width="1.5"/>
+      <path d="M0 104 V264 M-40 174 L0 152 L40 174 M-42 214 L0 194 L42 214" fill="none" stroke="#d7b35c" stroke-opacity=".65" stroke-width="1.4"/>
+      <polygon points="0,132 12,150 0,168 -12,150" fill="#07152d" stroke="#d7b35c" stroke-width="1.8"/>
+      <circle cx="0" cy="150" r="4" fill="#8eb8ff" filter="url(#softGlow)" class="throne-surge"/>
+
+      <polygon points="-58,262 58,262 74,288 -74,288" fill="url(#crimsonSeat)" stroke="#d7b35c" stroke-width="1.6"/>
+      <rect x="-78" y="288" width="156" height="30" rx="3" fill="#07152d" stroke="#3976d6" stroke-width="2"/>
+      <path d="M-46 288 V318 M0 288 V318 M46 288 V318" stroke="#d7b35c" stroke-opacity=".65" stroke-width="1.5"/>
+
+      <path d="M-94 220 L-56 232 L-56 314 L-90 314 L-98 246 Z" fill="url(#steel)" stroke="#d7b35c" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M94 220 L56 232 L56 314 L90 314 L98 246 Z" fill="url(#steel)" stroke="#d7b35c" stroke-width="1.8" stroke-linejoin="round"/>
+      <rect x="-88" y="232" width="24" height="5" rx="2" fill="#8eb8ff" filter="url(#softGlow)" class="throne-surge"/>
+      <rect x="64" y="232" width="24" height="5" rx="2" fill="#8eb8ff" filter="url(#softGlow)" class="throne-surge"/>
+      <circle cx="-76" cy="254" r="3" fill="#e22d36"/>
+      <circle cx="76" cy="254" r="3" fill="#d7b35c"/>
+    </g>
+
+    <!-- PHASE 1: CHAPTER MASTER WALKING UP THE DAIS -->
+    <g class="cm-walk">
+      <ellipse cx="0" cy="316" rx="44" ry="7" fill="#000" opacity=".55"/>
+      <path d="M-44 186 L-56 288 L0 296 L56 288 L44 186 Z" fill="url(#crimsonSeat)" stroke="#d7b35c" stroke-width="1.8" stroke-linejoin="round"/>
+      <g class="walk-leg-l" stroke="#02050b" stroke-width="2" stroke-linejoin="round">
+        <path d="M-28 246 L-8 246 L-10 294 L-34 294 Z" fill="url(#gravisBlue)"/>
+        <polygon points="-29,264 -10,264 -13,276 -26,276" fill="url(#goldTrim)"/>
+        <path d="M-36 290 L-8 290 L-5 314 L-40 314 Z" fill="#071b48" stroke="#d7b35c" stroke-width="1.4"/>
+      </g>
+      <g class="walk-leg-r" stroke="#02050b" stroke-width="2" stroke-linejoin="round">
+        <path d="M8 246 L28 246 L34 294 L10 294 Z" fill="url(#gravisBlue)"/>
+        <polygon points="10,264 29,264 26,276 13,276" fill="url(#goldTrim)"/>
+        <path d="M8 290 L36 290 L40 314 L5 314 Z" fill="#071b48" stroke="#d7b35c" stroke-width="1.4"/>
+      </g>
+      <g filter="url(#softGlow)">
+        <path d="M-28 158 A30 30 0 0 1 28 158" fill="none" stroke="url(#goldTrim)" stroke-width="3.2"/>
+        <path d="M0 116 V127 M-15 120 L-10 130 M15 120 L10 130 M-27 132 L-19 139 M27 132 L19 139" stroke="#fff1a8" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <path d="M-36 184 L0 174 L36 184 L32 248 L0 256 L-32 248 Z" fill="url(#gravisBlue)" stroke="#02050b" stroke-width="2"/>
+      <path d="M-24 176 Q0 192 24 176 L20 194 Q0 205 -20 194 Z" fill="#0a245d" stroke="url(#goldTrim)" stroke-width="2"/>
+      <path d="M-26 204 L-8 212 L0 206 L8 212 L26 204 L20 218 L0 222 L-20 218 Z" fill="url(#goldTrim)"/>
+      <rect x="-30" y="238" width="60" height="9" rx="2" fill="#07152d" stroke="#d7b35c" stroke-width="1.6"/>
+      <path d="M-11 248 H11 L9 278 L0 284 L-9 278 Z" fill="url(#crimsonSeat)" stroke="#d7b35c" stroke-width="1.4"/>
+      <path d="M-32 182 C-54 178 -66 192 -64 216 L-34 218 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.6"/>
+      <path d="M32 182 C54 178 66 192 64 216 L34 218 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.6"/>
+      <g class="walk-arm-l">
+        <path d="M-54 214 L-38 214 L-40 240 L-60 238 Z" fill="url(#gravisBlue)" stroke="#02050b" stroke-width="1.8"/>
+        <path d="M-66 232 L-40 230 L-38 258 L-68 256 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.2"/>
+      </g>
+      <g class="walk-arm-r">
+        <path d="M38 214 L54 214 L60 238 L40 240 Z" fill="url(#gravisBlue)" stroke="#02050b" stroke-width="1.8"/>
+        <path d="M40 230 L66 232 L68 256 L38 258 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.2"/>
+      </g>
+      <!-- Hrithik head -->
+      <g>
+        <rect x="-7" y="172" width="14" height="12" rx="3" fill="#9c6a47"/>
+        <path d="M-14 150 C-14 139 14 139 14 150 L13.5 166 C13 175 6 180 0 180 C-6 180 -13 175 -13.5 166 Z" fill="url(#skinTone)" stroke="#5c3a22" stroke-width="0.9"/>
+        <path d="M-12.5 164 C-12 174 -5.5 179.5 0 179.5 C5.5 179.5 12 174 12.5 164 C10 172 5 175.5 0 175.5 C-5 175.5 -10 172 -12.5 164 Z" fill="#2b211b" opacity=".48"/>
+        <path d="M-16 155 C-18 142 -15 130 -6 128 C-1 125 6 126 11 130 C17 132 18 143 16 155 L13.5 152 C12 145 7 143 1 144 C-4 143 -11 146 -13.5 152 Z" fill="#111318"/>
+        <g fill="#8eb8ff" fill-opacity=".14" stroke="#dce8f8" stroke-width="1.25">
+          <rect x="-12" y="155" width="10.2" height="7.6" rx="1.8"/>
+          <rect x="1.8" y="155" width="10.2" height="7.6" rx="1.8"/>
+        </g>
+        <path d="M-1.8 157.8 H1.8" fill="none" stroke="#dce8f8" stroke-width="1.1"/>
+        <circle cx="-6.5" cy="158.5" r="1.2" fill="#161210"/><circle cx="6.5" cy="158.5" r="1.2" fill="#161210"/>
+        <path d="M-5.8 168.5 Q0 166.5 5.8 168.5" fill="none" stroke="#241a15" stroke-width="1.8" stroke-linecap="round" opacity=".8"/>
+      </g>
+    </g>
+
+    <!-- PHASE 2: TRUE SEATED POSE ON THE COMMAND THRONE -->
+    <g class="cm-seated">
+      <path d="M-46 196 L-54 274 L0 280 L54 274 L46 196 Z" fill="url(#crimsonSeat)" stroke="#d7b35c" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- Bent seated legs: wide-set foreshortened thighs + golden kneepads + shins planted on top dais step -->
+      <g stroke="#02050b" stroke-width="2" stroke-linejoin="round">
+        <path d="M-32 246 L-10 246 L-18 272 L-48 272 Z" fill="url(#gravisBlue)"/>
+        <path d="M10 246 L32 246 L48 272 L18 272 Z" fill="url(#gravisBlue)"/>
+        <path d="M-48 270 L-20 270 L-22 302 L-50 302 Z" fill="url(#gravisDark)"/>
+        <polygon points="-48,266 -20,266 -24,280 -44,280" fill="url(#goldTrim)"/>
+        <path d="M-54 298 L-18 298 L-15 316 L-57 316 Z" fill="#071b48" stroke="#d7b35c" stroke-width="1.6"/>
+        <path d="M20 270 L48 270 L50 302 L22 302 Z" fill="url(#gravisDark)"/>
+        <polygon points="20,266 48,266 44,280 24,280" fill="url(#goldTrim)"/>
+        <path d="M18 298 L54 298 L57 316 L15 316 Z" fill="#071b48" stroke="#d7b35c" stroke-width="1.6"/>
+      </g>
+
+      <g class="seated-torso">
+        <g filter="url(#softGlow)">
+          <path d="M-28 158 A30 30 0 0 1 28 158" fill="none" stroke="url(#goldTrim)" stroke-width="3.2"/>
+          <path d="M0 116 V127 M-15 120 L-10 130 M15 120 L10 130 M-27 132 L-19 139 M27 132 L19 139 M-33 147 L-24 150 M33 147 L24 150" stroke="#fff1a8" stroke-width="2" stroke-linecap="round"/>
+        </g>
+
+        <rect x="-32" y="160" width="12" height="26" rx="3" fill="#0a245d" stroke="#d7b35c" stroke-width="1.4"/>
+        <rect x="20" y="160" width="12" height="26" rx="3" fill="#0a245d" stroke="#d7b35c" stroke-width="1.4"/>
+
+        <path d="M-36 184 L0 174 L36 184 L32 248 L0 256 L-32 248 Z" fill="url(#gravisBlue)" stroke="#02050b" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M-24 176 Q0 192 24 176 L20 194 Q0 205 -20 194 Z" fill="#0a245d" stroke="url(#goldTrim)" stroke-width="2"/>
+        <path d="M-26 204 L-8 212 L0 206 L8 212 L26 204 L20 218 L0 222 L-20 218 Z" fill="url(#goldTrim)" stroke="#72501f" stroke-width="0.9"/>
+        <circle cx="0" cy="213" r="4.5" fill="#07152d" stroke="#fff1a8" stroke-width="1.2"/>
+        <rect x="-30" y="238" width="60" height="9" rx="2" fill="#07152d" stroke="#d7b35c" stroke-width="1.6"/>
+        <rect x="-7" y="236" width="14" height="13" rx="2" fill="url(#goldTrim)"/>
+        <path d="M-11 248 H11 L9 278 L0 284 L-9 278 Z" fill="url(#crimsonSeat)" stroke="#d7b35c" stroke-width="1.4"/>
+        <path d="M-4 260 A4 4 0 1 1 4 260 M-5 266 H-2 M2 266 H5" fill="none" stroke="#f4ead5" stroke-width="1.4"/>
+
+        <!-- Marneus Calgar Pauldrons -->
+        <g stroke-linejoin="round">
+          <path d="M-32 182 C-54 178 -66 192 -64 216 L-34 218 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.6"/>
+          <path d="M-53 198 A5.5 5.5 0 1 1 -42 198 M-54 205 H-50 M-45 205 H-41" fill="none" stroke="#f4ead5" stroke-width="1.7"/>
+          <path d="M32 182 C54 178 66 192 64 216 L34 218 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.6"/>
+          <path d="M41 198 L48 192 L55 198 M43 205 L48 200 L53 205" fill="none" stroke="#fff1a8" stroke-width="1.7"/>
+        </g>
+
+        <!-- Gauntlets of Ultramar resting squarely ON TOP of armrests -->
+        <path d="M-58 214 L-40 214 L-48 228 L-68 224 Z" fill="url(#gravisBlue)" stroke="#02050b" stroke-width="1.8"/>
+        <path d="M-92 214 L-60 218 L-62 238 L-94 234 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.2" stroke-linejoin="round"/>
+        <rect x="-98" y="218" width="8" height="10" rx="1.5" fill="#8b969e" stroke="#02050b" stroke-width="1.2"/>
+        <rect x="-86" y="226" width="18" height="4" rx="1.5" fill="#8eb8ff" filter="url(#softGlow)"/>
+
+        <path d="M40 214 L58 214 L68 224 L48 228 Z" fill="url(#gravisBlue)" stroke="#02050b" stroke-width="1.8"/>
+        <path d="M60 218 L92 214 L94 234 L62 238 Z" fill="url(#gravisBlue)" stroke="url(#goldTrim)" stroke-width="2.2" stroke-linejoin="round"/>
+        <rect x="90" y="218" width="8" height="10" rx="1.5" fill="#8b969e" stroke="#02050b" stroke-width="1.2"/>
+        <rect x="68" y="226" width="18" height="4" rx="1.5" fill="#8eb8ff" filter="url(#softGlow)"/>
+
+        <!-- Hrithik likeness head -->
+        <g>
+          <rect x="-7" y="172" width="14" height="12" rx="3" fill="#9c6a47"/>
+          <ellipse cx="-14.5" cy="160" rx="2.5" ry="4.5" fill="#a8734f"/>
+          <ellipse cx="14.5" cy="160" rx="2.5" ry="4.5" fill="#a8734f"/>
+          <path d="M-14 150 C-14 139 14 139 14 150 L13.5 166 C13 175 6 180 0 180 C-6 180 -13 175 -13.5 166 Z" fill="url(#skinTone)" stroke="#5c3a22" stroke-width="0.9"/>
+          <path d="M-12.5 164 C-12 174 -5.5 179.5 0 179.5 C5.5 179.5 12 174 12.5 164 C10 172 5 175.5 0 175.5 C-5 175.5 -10 172 -12.5 164 Z" fill="#2b211b" opacity=".48"/>
+          <path d="M-16 155 C-18 142 -15 130 -6 128 C-1 125 6 126 11 130 C17 132 18 143 16 155 L13.5 152 C12 145 7 143 1 144 C-4 143 -11 146 -13.5 152 Z" fill="#111318" stroke="#02050b" stroke-width="1"/>
+          <path d="M-10 133 Q-3 128 3 133 M-3 136 Q4 131 10 137 M-8 142 Q-2 138 2 144" fill="none" stroke="#282d38" stroke-width="1.3" stroke-linecap="round"/>
+          <circle cx="6.5" cy="146.5" r="0.95" fill="#d7b35c"/>
+          <circle cx="9.2" cy="148.2" r="0.95" fill="#d7b35c"/>
+          <circle cx="11.2" cy="150.6" r="0.95" fill="#d7b35c"/>
+          <path d="M-10.5 154.5 Q-6.5 153 -3 154.5 M3 154.5 Q6.5 153 10.5 154.5" fill="none" stroke="#141210" stroke-width="1.6" stroke-linecap="round"/>
+          <ellipse cx="-6.5" cy="158.5" rx="2.3" ry="1.4" fill="#f4ead5"/><circle cx="-6.5" cy="158.5" r="1.2" fill="#161210"/>
+          <ellipse cx="6.5" cy="158.5" rx="2.3" ry="1.4" fill="#f4ead5"/><circle cx="6.5" cy="158.5" r="1.2" fill="#161210"/>
+          <g fill="#8eb8ff" fill-opacity=".14" stroke="#dce8f8" stroke-width="1.25">
+            <rect x="-12" y="155" width="10.2" height="7.6" rx="1.8"/>
+            <rect x="1.8" y="155" width="10.2" height="7.6" rx="1.8"/>
+          </g>
+          <path d="M-1.8 157.8 H1.8 M-14 157.2 L-12 157.5 M12 157.5 L14 157.2" fill="none" stroke="#dce8f8" stroke-width="1.1"/>
+          <path d="M-10.5 156.6 L-8 160.8 M3.3 156.6 L5.8 160.8" stroke="#ffffff" stroke-opacity=".4" stroke-width="0.9"/>
+          <path d="M0 158 L-1.4 164.5 Q0 166 1.4 164.5" fill="none" stroke="#7d4f32" stroke-width="1.1" stroke-linecap="round"/>
+          <path d="M-5.8 168.5 Q0 166.5 5.8 168.5" fill="none" stroke="#241a15" stroke-width="1.8" stroke-linecap="round" opacity=".8"/>
+          <path d="M-4.2 171.2 Q0 172.8 4.2 171.2" fill="none" stroke="#6e3d2c" stroke-width="1.3" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Bottom console status labels (cleanly below the dais at y=397) -->
+    <g font-family="Consolas, monospace" font-size="11" letter-spacing="2">
+      <text x="68" y="397" fill="#d7b35c" opacity=".9">CHAMBER 01 // THE COMMAND THRONE</text>
+      <text x="1014" y="397" fill="#8eb8ff" text-anchor="end">CHAPTER MASTER · ENTHRONED</text>
+      <circle cx="1028" cy="393" r="4" fill="#e22d36" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <rect x="12" y="12" width="1076" height="396" rx="12" fill="none" stroke="#d7b35c" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M32 54V28h26M1068 54V28h-26M32 366v26h26M1068 366v26h-26" fill="none" stroke="#d7b35c" stroke-width="3.5"/>
+</svg>
