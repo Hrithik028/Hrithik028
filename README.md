@@ -35,7 +35,7 @@ I’m **Hrithik**, a data-focused builder working across analytics, software, an
 </p>
 
 <p align="center">
-  <img src="./assets/quest-log.svg" width="100%" alt="Quest Log — Active Operations listing CodeSentinel, WorkflowHQ, Relay, Crewweave, and PayTracker" />
+  <img src="./assets/quest-log.svg" width="100%" alt="Quest Log — Active Operations: CodeSentinel (Active, JavaScript) — AI-aware CI/CD quality gate with deterministic tests and security checks; WorkflowHQ (Active, TypeScript) — Full-stack task workflow platform built with React, Express and PostgreSQL; Relay (Active, HTML) — Windows and Android companion for Codex, Claude and integrated PC access; Crewweave (Active, TypeScript) — Multi-agent workspace tracing business notes into reviewed workflows; PayTracker (Complete, Python) — Private local-first payslip and shift reconciliation app for Windows." />
 </p>
 
 <p align="center">

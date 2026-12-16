@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="390" viewBox="0 0 1100 390" role="img" aria-labelledby="title desc">
   <title id="title">Quest Log — Active Operations</title>
-  <desc id="desc">A Data Forge mission table listing notable Hrithik028 repositories: CodeSentinel, WorkflowHQ, Relay, Crewweave, and PayTracker with status glyphs, descriptions, and primary languages.</desc>
+  <desc id="desc">A Data Forge mission table listing notable Hrithik028 repositories: CodeSentinel (Active, JavaScript — AI-aware CI/CD quality gate with deterministic tests and security checks), WorkflowHQ (Active, TypeScript — Full-stack task workflow platform built with React, Express and PostgreSQL), Relay (Active, HTML — Windows and Android companion for Codex, Claude and integrated PC access), Crewweave (Active, TypeScript — Multi-agent workspace tracing business notes into reviewed workflows), and PayTracker (Complete, Python — Private local-first payslip and shift reconciliation app for Windows).</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#07152d"/>
