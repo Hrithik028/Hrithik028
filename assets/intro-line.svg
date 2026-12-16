@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="64" viewBox="0 0 1100 64" role="img" aria-labelledby="title desc">
+  <title id="title">From raw data, useful systems.</title>
+  <desc id="desc">An animated console tagline that types out From raw data, useful systems. character by character above a subtle secondary line.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#02050b"/>
+      <stop offset=".5" stop-color="#07152d"/>
+      <stop offset="1" stop-color="#02050b"/>
+    </linearGradient>
+    <clipPath id="typeReveal">
+      <rect x="370" y="6" width="360" height="30">
+        <animate
+          attributeName="width"
+          values="0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216;228;240;252;264;276;288;300;312;324;336;348;360;360"
+          keyTimes="0;0.02;0.04;0.06;0.08;0.10;0.12;0.14;0.16;0.18;0.20;0.22;0.24;0.26;0.28;0.30;0.32;0.34;0.36;0.38;0.40;0.42;0.44;0.46;0.48;0.50;0.52;0.54;0.56;0.58;0.60;1"
+          dur="6.5s"
+          calcMode="discrete"
+          repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="1098" height="62" rx="10" fill="url(#bg)" stroke="#234d99" stroke-opacity=".8" stroke-width="1.5"/>
+  <path d="M16 20V10h12M1084 20V10h-12M16 44v10h12M1084 44v10h-12" fill="none" stroke="#d7b35c" stroke-width="2"/>
+
+  <text x="350" y="29" fill="#d7b35c" font-family="Consolas, monospace" font-size="18" font-weight="700">&gt;</text>
+
+  <g clip-path="url(#typeReveal)">
+    <text x="370" y="29" fill="#f4ead5" font-family="Consolas, monospace" font-size="18" font-weight="700" textLength="360" lengthAdjust="spacing">From raw data, useful systems.</text>
+  </g>
+
+  <rect x="734" y="14" width="9" height="17" rx="1" fill="#d7b35c">
+    <animate
+      attributeName="x"
+      values="370;382;394;406;418;430;442;454;466;478;490;502;514;526;538;550;562;574;586;598;610;622;634;646;658;670;682;694;706;718;734;734"
+      keyTimes="0;0.02;0.04;0.06;0.08;0.10;0.12;0.14;0.16;0.18;0.20;0.22;0.24;0.26;0.28;0.30;0.32;0.34;0.36;0.38;0.40;0.42;0.44;0.46;0.48;0.50;0.52;0.54;0.56;0.58;0.60;1"
+      dur="6.5s"
+      calcMode="discrete"
+      repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.48;0.5;0.98;1" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="550" y="51" fill="#8eb8ff" font-family="Consolas, monospace" font-size="12" letter-spacing="2" text-anchor="middle">FROM COMPLEX PROBLEMS, CLEAR DECISIONS.</text>
+</svg>

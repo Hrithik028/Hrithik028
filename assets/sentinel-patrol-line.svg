@@ -9,6 +9,14 @@
       <stop offset=".9" stop-color="#d7b35c"/>
       <stop offset="1" stop-color="#d7b35c" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="trackSweep" x1="0" x2="1">
+      <stop offset="0" stop-color="#8eb8ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff1a8" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#8eb8ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="trackClip">
+      <rect x="36" y="116" width="1128" height="8"/>
+    </clipPath>
     <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#5b94f2"/>
       <stop offset=".45" stop-color="#164ba8"/>
@@ -94,6 +102,11 @@
 
   <rect width="1200" height="150" fill="#02050b" fill-opacity="0"/>
   <rect x="36" y="119" width="1128" height="2" rx="1" fill="url(#track)" filter="url(#softGlow)"/>
+  <g clip-path="url(#trackClip)">
+    <rect x="-220" y="118" width="220" height="4" rx="2" fill="url(#trackSweep)" filter="url(#softGlow)">
+      <animate attributeName="x" values="-220;1200" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
   <path d="M60 108v24m1080-24v24" stroke="#d7b35c" stroke-width="2" opacity=".6"/>
   <path d="M81 115h43v10H81l10-5zm1038 0h-43v10h43l-10-5z" fill="#d7b35c" opacity=".5"/>
 

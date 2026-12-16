@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="44" viewBox="0 0 1100 44" role="img" aria-labelledby="title desc">
+  <title id="title">The Data Forge focus marquee</title>
+  <desc id="desc">An animated horizontal ticker cycling through SQL, Python, React, PostgreSQL, Analytics Engineering, Data Products, TypeScript, and CI/CD.</desc>
+  <defs>
+    <linearGradient id="stripBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#02050b"/>
+      <stop offset=".5" stop-color="#07152d"/>
+      <stop offset="1" stop-color="#02050b"/>
+    </linearGradient>
+    <linearGradient id="fadeLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#02050b" stop-opacity="1"/>
+      <stop offset="1" stop-color="#02050b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#02050b" stop-opacity="0"/>
+      <stop offset="1" stop-color="#02050b" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="tickerClip">
+      <rect x="24" y="4" width="1052" height="36" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="1098" height="42" rx="8" fill="url(#stripBg)" stroke="#d7b35c" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M12 16V8h10M1088 16V8h-10M12 28v8h10M1088 28v8h-10" fill="none" stroke="#d7b35c" stroke-width="2"/>
+
+  <g clip-path="url(#tickerClip)">
+    <g font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#d7b35c">
+      <text x="0" y="27" textLength="1160" lengthAdjust="spacing">SQL · PYTHON · REACT · POSTGRESQL · ANALYTICS ENGINEERING · DATA PRODUCTS · TYPESCRIPT · CI/CD · </text>
+      <text x="1180" y="27" textLength="1160" lengthAdjust="spacing">SQL · PYTHON · REACT · POSTGRESQL · ANALYTICS ENGINEERING · DATA PRODUCTS · TYPESCRIPT · CI/CD · </text>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1180 0" dur="22s" repeatCount="indefinite"/>
+    </g>
+    <rect x="24" y="4" width="76" height="36" fill="url(#fadeLeft)"/>
+    <rect x="1000" y="4" width="76" height="36" fill="url(#fadeRight)"/>
+  </g>
+</svg>

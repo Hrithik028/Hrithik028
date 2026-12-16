@@ -3,11 +3,15 @@
 </p>
 
 <p align="center">
-  <em>“From raw data, useful systems. From complex problems, clear decisions.”</em>
+  <img src="./assets/intro-line.svg" width="100%" alt="From raw data, useful systems. From complex problems, clear decisions." />
 </p>
 
 <p align="center">
-  <img src="./assets/data-forge-command-throne.jpeg" width="100%" alt="A blue armored warrior approaching a gothic command throne surrounded by computer terminals" />
+  <img src="./assets/command-throne.svg" width="100%" alt="A gothic Data Forge command throne on a stepped dais surrounded by glowing terminal screens" />
+</p>
+
+<p align="center">
+  <img src="./assets/forge-ticker.svg" width="100%" alt="Focus areas marquee: SQL, Python, React, PostgreSQL, Analytics Engineering, Data Products, TypeScript, and CI/CD" />
 </p>
 
 <p align="center">
@@ -27,7 +31,19 @@ I’m **Hrithik**, a data-focused builder working across analytics, software, an
 </details>
 
 <p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="./assets/quest-log.svg" width="100%" alt="Quest Log — Active Operations listing CodeSentinel, WorkflowHQ, Relay, Crewweave, and PayTracker" />
+</p>
+
+<p align="center">
   <img src="./assets/sentinel-patrol-line.svg" width="100%" alt="A miniature blue armored marine and green ork exchanging sword strikes along a glowing patrol line" />
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
 </p>
 
 <p align="center">
@@ -41,11 +57,23 @@ I’m **Hrithik**, a data-focused builder working across analytics, software, an
 </p>
 
 <p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
   <img src="./assets/tech-stack.svg" width="100%" alt="Hrithik's technology stack" />
 </p>
 
 <p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
   <img src="./assets/github-stats.svg" width="100%" alt="Verified GitHub statistics snapshot for Hrithik028" />
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
 </p>
 
 <p align="center">

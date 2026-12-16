@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">The Data Forge Command Throne</title>
+  <desc id="desc">A gothic command throne on a stepped dais inside a vaulted navy chamber, flanked by glowing terminal screens and steel-blue data conduits with gold and crimson trim.</desc>
+  <defs>
+    <linearGradient id="chamberBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#02050b"/>
+      <stop offset=".55" stop-color="#07152d"/>
+      <stop offset="1" stop-color="#02050b"/>
+    </linearGradient>
+    <radialGradient id="throneAura" cx="50%" cy="46%" r="42%">
+      <stop offset="0" stop-color="#3976d6" stop-opacity=".42"/>
+      <stop offset=".5" stop-color="#123e8f" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#02050b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3976d6"/>
+      <stop offset=".45" stop-color="#123e8f"/>
+      <stop offset="1" stop-color="#07152d"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4ead5"/>
+      <stop offset=".45" stop-color="#d7b35c"/>
+      <stop offset="1" stop-color="#72501f"/>
+    </linearGradient>
+    <linearGradient id="crimsonSeat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a82436"/>
+      <stop offset=".55" stop-color="#8b1e2d"/>
+      <stop offset="1" stop-color="#3f0b13"/>
+    </linearGradient>
+    <linearGradient id="screenBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1b38"/>
+      <stop offset="1" stop-color="#02050b"/>
+    </linearGradient>
+    <linearGradient id="floorGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d7b35c" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#3976d6" stop-opacity=".75"/>
+      <stop offset=".5" stop-color="#d7b35c" stop-opacity=".95"/>
+      <stop offset=".75" stop-color="#3976d6" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#d7b35c" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="innerFrame">
+      <rect x="12" y="12" width="1076" height="396" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer frame -->
+  <rect width="1100" height="420" rx="18" fill="#02050b"/>
+  <rect x="1" y="1" width="1098" height="418" rx="17" fill="url(#chamberBg)" stroke="#d7b35c" stroke-opacity=".6" stroke-width="2"/>
+
+  <g clip-path="url(#innerFrame)">
+    <!-- Ambient chamber glow -->
+    <rect x="12" y="12" width="1076" height="396" fill="url(#throneAura)"/>
+
+    <!-- Vaulted gothic arches in background -->
+    <g fill="none" stroke="#1c3d7a" stroke-opacity=".55">
+      <path d="M550 32 C475 72 440 145 440 340 M550 32 C625 72 660 145 660 340" stroke-width="3"/>
+      <path d="M550 52 C490 88 462 152 462 340 M550 52 C610 88 638 152 638 340" stroke-width="1.5" stroke="#3976d6" stroke-opacity=".45"/>
+      <path d="M295 44 C235 88 212 160 212 348 M295 44 C355 88 378 160 378 348" stroke-width="2"/>
+      <path d="M805 44 C745 88 722 160 722 348 M805 44 C865 88 888 160 888 348" stroke-width="2"/>
+      <path d="M115 60 C72 104 54 170 54 352 M115 60 C158 104 176 170 176 352" stroke-width="1.5" stroke-opacity=".35"/>
+      <path d="M985 60 C942 104 924 170 924 352 M985 60 C1028 104 1046 170 1046 352" stroke-width="1.5" stroke-opacity=".35"/>
+    </g>
+
+    <!-- Central stained-data rose / forge sigil behind the throne -->
+    <g transform="translate(550 116)" opacity=".7">
+      <circle r="44" fill="#07152d" stroke="#d7b35c" stroke-width="1.5" stroke-opacity=".7"/>
+      <circle r="31" fill="none" stroke="#3976d6" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <path d="M0-44V44M-44 0H44M-31-31L31 31M31-31L-31 31" stroke="#3976d6" stroke-opacity=".4" stroke-width="1"/>
+      <polygon points="0,-20 14,0 0,20 -14,0" fill="#8b1e2d" stroke="#d7b35c" stroke-width="1.5"/>
+      <circle r="5" fill="#8eb8ff" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Ribbed gothic columns -->
+    <g fill="#050e20" stroke="#234d99" stroke-width="1.5">
+      <rect x="174" y="34" width="28" height="316"/>
+      <rect x="382" y="28" width="26" height="312"/>
+      <rect x="692" y="28" width="26" height="312"/>
+      <rect x="898" y="34" width="28" height="316"/>
+    </g>
+    <!-- Gold capital accents & crimson sconce beacons -->
+    <g fill="#d7b35c" opacity=".8">
+      <rect x="170" y="34" width="36" height="5" rx="1"/>
+      <rect x="378" y="28" width="34" height="5" rx="1"/>
+      <rect x="688" y="28" width="34" height="5" rx="1"/>
+      <rect x="894" y="34" width="36" height="5" rx="1"/>
+    </g>
+    <g fill="#e22d36" filter="url(#softGlow)">
+      <circle cx="395" cy="94" r="3.5"><animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/></circle>
+      <circle cx="705" cy="94" r="3.5"><animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" begin="1.3s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Chamber floor perspective grid -->
+    <path d="M12 346 H1088" stroke="#3976d6" stroke-opacity=".5" stroke-width="1.5"/>
+    <path d="M12 346 L12 408 L1088 408 L1088 346 Z" fill="#030812"/>
+    <g stroke="#234d99" stroke-opacity=".35" stroke-width="1">
+      <path d="M550 346 L550 408 M430 346 L350 408 M670 346 L750 408 M300 346 L150 408 M800 346 L950 408"/>
+      <path d="M12 368 H1088 M12 390 H1088"/>
+    </g>
+
+    <!-- Stepped obsidian dais under the throne -->
+    <g stroke="#3976d6" stroke-width="1.5">
+      <polygon points="340,368 760,368 790,394 310,394" fill="#07152d"/>
+      <polygon points="382,344 718,344 744,368 356,368" fill="#0a1b38"/>
+      <polygon points="424,322 676,322 698,344 402,344" fill="#0d2247" stroke="#d7b35c" stroke-opacity=".75"/>
+    </g>
+    <!-- Glowing conduit line across dais -->
+    <rect x="358" y="366" width="384" height="3" rx="1.5" fill="url(#floorGlow)" filter="url(#softGlow)"/>
+    <path d="M475 394 L495 368 L510 344 M625 394 L605 368 L590 344" fill="none" stroke="#d7b35c" stroke-width="2" stroke-opacity=".75"/>
+
+    <!-- LEFT TERMINAL BANK -->
+    <!-- Upper left holo-screen -->
+    <g transform="translate(56 82)">
+      <rect width="174" height="96" rx="6" fill="url(#screenBg)" stroke="#3976d6" stroke-width="1.8"/>
+      <rect x="1" y="1" width="172" height="18" rx="5" fill="#0a1b38"/>
+      <text x="10" y="13" fill="#d7b35c" font-family="Consolas, monospace" font-size="9" letter-spacing="1.5">PIPELINE // SQL</text>
+      <circle cx="160" cy="10" r="3" fill="#8eb8ff"/>
+      <!-- Data bars -->
+      <rect x="12" y="30" width="92" height="6" rx="2" fill="#3976d6"/>
+      <rect x="12" y="42" width="134" height="6" rx="2" fill="#8eb8ff" opacity=".8"/>
+      <rect x="12" y="54" width="68" height="6" rx="2" fill="#d7b35c" opacity=".85"/>
+      <rect x="12" y="66" width="114" height="6" rx="2" fill="#3976d6" opacity=".7"/>
+      <path d="M12 84 L38 78 L64 82 L94 74 L126 79 L160 71" fill="none" stroke="#d7b35c" stroke-width="1.6"/>
+      <rect x="10" y="24" width="154" height="2" fill="#8eb8ff" opacity=".35">
+        <animate attributeName="y" values="24;88;24" dur="5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Main left angled terminal console -->
+    <g transform="translate(46 200)">
+      <polygon points="0,12 198,0 198,132 0,144" fill="url(#screenBg)" stroke="#d7b35c" stroke-opacity=".75" stroke-width="1.8"/>
+      <polygon points="8,20 190,9 190,30 8,40" fill="#0d2247"/>
+      <text x="18" y="32" fill="#d7b35c" font-family="Consolas, monospace" font-size="10" letter-spacing="1.5">TELEMETRY NODE 01</text>
+      <g font-family="Consolas, monospace" font-size="9" fill="#8eb8ff">
+        <text x="18" y="58">&gt; SELECT * FROM forge</text>
+        <text x="18" y="74" fill="#b8c6dd">&gt; ROWS VERIFIED: 100%</text>
+        <text x="18" y="90" fill="#d7b35c">&gt; SCHEMA: STAR_GOLD</text>
+        <text x="18" y="106" fill="#8eb8ff">&gt; STATUS: NOMINAL</text>
+      </g>
+      <rect x="128" y="98" width="6" height="10" fill="#d7b35c">
+        <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+      <!-- Console pedestal -->
+      <path d="M40 142 L32 162 H174 L166 134" fill="#07152d" stroke="#234d99" stroke-width="1.5"/>
+    </g>
+
+    <!-- Inner left monitor -->
+    <g transform="translate(262 184)">
+      <rect width="114" height="122" rx="6" fill="url(#screenBg)" stroke="#3976d6" stroke-width="1.6"/>
+      <text x="10" y="18" fill="#8eb8ff" font-family="Consolas, monospace" font-size="9" letter-spacing="1">METRICS</text>
+      <path d="M10 24 H104" stroke="#3976d6" stroke-opacity=".5"/>
+      <!-- Mini bar chart -->
+      <rect x="16" y="70" width="12" height="36" rx="2" fill="#3976d6"/>
+      <rect x="34" y="54" width="12" height="52" rx="2" fill="#8eb8ff"/>
+      <rect x="52" y="62" width="12" height="44" rx="2" fill="#d7b35c"/>
+      <rect x="70" y="42" width="12" height="64" rx="2" fill="#3976d6"/>
+      <rect x="88" y="48" width="12" height="58" rx="2" fill="#8b1e2d"/>
+      <path d="M57 122 V154" stroke="#234d99" stroke-width="4"/>
+    </g>
+
+    <!-- RIGHT TERMINAL BANK -->
+    <!-- Upper right holo-screen -->
+    <g transform="translate(870 82)">
+      <rect width="174" height="96" rx="6" fill="url(#screenBg)" stroke="#3976d6" stroke-width="1.8"/>
+      <rect x="1" y="1" width="172" height="18" rx="5" fill="#0a1b38"/>
+      <text x="10" y="13" fill="#d7b35c" font-family="Consolas, monospace" font-size="9" letter-spacing="1.5">SENTINEL // CI</text>
+      <circle cx="160" cy="10" r="3" fill="#e22d36">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Network nodes -->
+      <g stroke="#3976d6" stroke-width="1.2">
+        <line x1="34" y1="44" x2="86" y2="38"/>
+        <line x1="86" y1="38" x2="140" y2="52"/>
+        <line x1="34" y1="44" x2="64" y2="76"/>
+        <line x1="64" y1="76" x2="140" y2="52"/>
+        <line x1="86" y1="38" x2="112" y2="78"/>
+      </g>
+      <circle cx="34" cy="44" r="5" fill="#8eb8ff"/>
+      <circle cx="86" cy="38" r="6" fill="#d7b35c"/>
+      <circle cx="140" cy="52" r="5" fill="#8eb8ff"/>
+      <circle cx="64" cy="76" r="4.5" fill="#3976d6"/>
+      <circle cx="112" cy="78" r="4.5" fill="#8b1e2d"/>
+      <rect x="10" y="24" width="154" height="2" fill="#d7b35c" opacity=".3">
+        <animate attributeName="y" values="88;24;88" dur="5.6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Main right angled terminal console -->
+    <g transform="translate(856 200)">
+      <polygon points="0,0 198,12 198,144 0,132" fill="url(#screenBg)" stroke="#d7b35c" stroke-opacity=".75" stroke-width="1.8"/>
+      <polygon points="8,9 190,20 190,40 8,30" fill="#0d2247"/>
+      <text x="18" y="26" fill="#d7b35c" font-family="Consolas, monospace" font-size="10" letter-spacing="1.5">DEPLOY NODE 02</text>
+      <g font-family="Consolas, monospace" font-size="9" fill="#8eb8ff">
+        <text x="18" y="54">&gt; GATE: DETERMINISTIC</text>
+        <text x="18" y="70" fill="#b8c6dd">&gt; TESTS: PASSING</text>
+        <text x="18" y="86" fill="#d7b35c">&gt; API: POSTGRESQL</text>
+        <text x="18" y="102" fill="#8eb8ff">&gt; BUILD: VERIFIED</text>
+      </g>
+      <rect x="130" y="94" width="6" height="10" fill="#8eb8ff">
+        <animate attributeName="opacity" values="1;0;1" dur="1.1s" begin="0.55s" repeatCount="indefinite"/>
+      </rect>
+      <path d="M32 134 L24 162 H166 L158 142" fill="#07152d" stroke="#234d99" stroke-width="1.5"/>
+    </g>
+
+    <!-- Inner right monitor -->
+    <g transform="translate(724 184)">
+      <rect width="114" height="122" rx="6" fill="url(#screenBg)" stroke="#3976d6" stroke-width="1.6"/>
+      <text x="10" y="18" fill="#8eb8ff" font-family="Consolas, monospace" font-size="9" letter-spacing="1">SYSTEMS</text>
+      <path d="M10 24 H104" stroke="#3976d6" stroke-opacity=".5"/>
+      <!-- Radial gauge -->
+      <circle cx="57" cy="68" r="28" fill="none" stroke="#1c3d7a" stroke-width="6"/>
+      <path d="M57 40 A28 28 0 1 1 32 82" fill="none" stroke="#d7b35c" stroke-width="6" stroke-linecap="round"/>
+      <text x="57" y="72" fill="#f4ead5" font-family="Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">99%</text>
+      <path d="M57 122 V154" stroke="#234d99" stroke-width="4"/>
+    </g>
+
+    <!-- Connecting floor cables from consoles to throne dais -->
+    <g fill="none" stroke="#3976d6" stroke-opacity=".55" stroke-width="2">
+      <path d="M244 334 C295 340 330 348 380 348"/>
+      <path d="M856 334 C805 340 770 348 720 348"/>
+    </g>
+
+    <!-- CENTRAL GOTHIC COMMAND THRONE -->
+    <g transform="translate(550 0)">
+      <!-- High gothic pointed backrest spire -->
+      <path d="M0 78 L-54 148 L-62 292 L62 292 L54 148 Z" fill="url(#steel)" stroke="url(#goldTrim)" stroke-width="2.6" stroke-linejoin="round"/>
+      <!-- Outer twin spire finials -->
+      <path d="M-54 148 L-74 118 L-66 254 L-58 254 Z" fill="#0a1b38" stroke="#d7b35c" stroke-width="1.6"/>
+      <path d="M54 148 L74 118 L66 254 L58 254 Z" fill="#0a1b38" stroke="#d7b35c" stroke-width="1.6"/>
+      <!-- Crown finial -->
+      <path d="M0 64 L-9 84 L0 94 L9 84 Z" fill="url(#goldTrim)" filter="url(#softGlow)"/>
+
+      <!-- Inner crimson backrest upholstery -->
+      <path d="M0 108 L-38 158 L-42 268 L42 268 L38 158 Z" fill="url(#crimsonSeat)" stroke="#d7b35c" stroke-width="1.5"/>
+      <!-- Gold gothic ribs on backrest -->
+      <path d="M0 108 V268 M-38 178 L0 156 L38 178 M-40 218 L0 198 L40 218" fill="none" stroke="#d7b35c" stroke-opacity=".65" stroke-width="1.4"/>
+      <!-- Center forge emblem -->
+      <polygon points="0,136 12,154 0,172 -12,154" fill="#07152d" stroke="#d7b35c" stroke-width="1.8"/>
+      <circle cx="0" cy="154" r="4" fill="#8eb8ff" filter="url(#softGlow)"/>
+
+      <!-- Seat cushion & base -->
+      <polygon points="-56,266 56,266 72,292 -72,292" fill="url(#crimsonSeat)" stroke="#d7b35c" stroke-width="1.6"/>
+      <rect x="-76" y="292" width="152" height="30" rx="3" fill="#07152d" stroke="#3976d6" stroke-width="2"/>
+      <path d="M-46 292 V322 M0 292 V322 M46 292 V322" stroke="#d7b35c" stroke-opacity=".65" stroke-width="1.5"/>
+
+      <!-- Armored armrests with built-in holo-keypads -->
+      <path d="M-92 224 L-54 236 L-54 318 L-88 318 L-96 250 Z" fill="url(#steel)" stroke="#d7b35c" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M92 224 L54 236 L54 318 L88 318 L96 250 Z" fill="url(#steel)" stroke="#d7b35c" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Glowing armrest strips -->
+      <rect x="-86" y="236" width="24" height="5" rx="2" fill="#8eb8ff" filter="url(#softGlow)"/>
+      <rect x="62" y="236" width="24" height="5" rx="2" fill="#8eb8ff" filter="url(#softGlow)"/>
+      <circle cx="-74" cy="258" r="3" fill="#e22d36"/>
+      <circle cx="74" cy="258" r="3" fill="#d7b35c"/>
+    </g>
+
+    <!-- Bottom console status labels -->
+    <g font-family="Consolas, monospace" font-size="11" letter-spacing="2">
+      <text x="72" y="392" fill="#d7b35c" opacity=".9">CHAMBER 01 // THE COMMAND THRONE</text>
+      <text x="1014" y="392" fill="#8eb8ff" text-anchor="end">FORGE CONSOLE · ONLINE</text>
+      <circle cx="1028" cy="388" r="4" fill="#e22d36" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- Inner gold border & corner brackets matching profile-header.svg -->
+  <rect x="12" y="12" width="1076" height="396" rx="12" fill="none" stroke="#d7b35c" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M32 54V28h26M1068 54V28h-26M32 366v26h26M1068 366v26h-26" fill="none" stroke="#d7b35c" stroke-width="3.5"/>
+</svg>

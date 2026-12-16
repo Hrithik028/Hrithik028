@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="390" viewBox="0 0 1100 390" role="img" aria-labelledby="title desc">
+  <title id="title">Quest Log — Active Operations</title>
+  <desc id="desc">A Data Forge mission table listing notable Hrithik028 repositories: CodeSentinel, WorkflowHQ, Relay, Crewweave, and PayTracker with status glyphs, descriptions, and primary languages.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07152d"/>
+      <stop offset="1" stop-color="#02050b"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="1098" height="388" rx="16" fill="url(#bg)" stroke="#d7b35c" stroke-opacity=".6" stroke-width="2"/>
+  <path d="M24 44V20h24M1076 44V20h-24M24 346v24h24M1076 346v24h-24" fill="none" stroke="#d7b35c" stroke-width="3"/>
+
+  <g font-family="Consolas, monospace">
+    <text x="62" y="54" fill="#d7b35c" font-size="20" font-weight="700" letter-spacing="3">QUEST LOG // ACTIVE OPERATIONS</text>
+    <text x="1038" y="52" fill="#8eb8ff" font-size="13" letter-spacing="1.5" text-anchor="end">◆ ACTIVE   ·   ◇ COMPLETE</text>
+    <path d="M44 72H1056" stroke="#d7b35c" stroke-opacity=".55"/>
+
+    <!-- Armoury-style table container -->
+    <rect x="44" y="94" width="1012" height="256" rx="7" fill="#02050b" stroke="#234d99"/>
+    <rect x="44" y="94" width="1012" height="42" rx="7" fill="#0a1b38"/>
+    <path d="M126 94v256M304 94v256M914 94v256M44 136h1012M44 179h1012M44 222h1012M44 265h1012M44 308h1012" stroke="#b8c6dd" stroke-opacity=".2"/>
+
+    <!-- Column headers -->
+    <text x="85" y="120" fill="#d7b35c" font-size="13" font-weight="700" letter-spacing="1.5" text-anchor="middle">STATUS</text>
+    <text x="146" y="120" fill="#d7b35c" font-size="13" font-weight="700" letter-spacing="1.5">OPERATION</text>
+    <text x="324" y="120" fill="#d7b35c" font-size="13" font-weight="700" letter-spacing="1.5">BRIEFING</text>
+    <text x="934" y="120" fill="#d7b35c" font-size="13" font-weight="700" letter-spacing="1.5">PRIMARY</text>
+
+    <!-- Row 1: CodeSentinel -->
+    <text x="85" y="163" fill="#e22d36" font-size="15" text-anchor="middle" filter="url(#glow)">◆<animate attributeName="opacity" values="0.55;1;0.55" dur="2.4s" repeatCount="indefinite"/></text>
+    <text x="146" y="163" fill="#f4ead5" font-size="14" font-weight="700">CodeSentinel</text>
+    <text x="324" y="163" fill="#b8c6dd" font-size="13">AI-aware CI/CD quality gate with deterministic tests &amp; security checks</text>
+    <text x="934" y="163" fill="#d7b35c" font-size="13">JavaScript</text>
+
+    <!-- Row 2: WorkflowHQ -->
+    <text x="85" y="206" fill="#3976d6" font-size="15" text-anchor="middle" filter="url(#glow)">◆<animate attributeName="opacity" values="0.55;1;0.55" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></text>
+    <text x="146" y="206" fill="#f4ead5" font-size="14" font-weight="700">WorkflowHQ</text>
+    <text x="324" y="206" fill="#b8c6dd" font-size="13">Full-stack task workflow platform built with React, Express &amp; PostgreSQL</text>
+    <text x="934" y="206" fill="#8eb8ff" font-size="13">TypeScript</text>
+
+    <!-- Row 3: Relay -->
+    <text x="85" y="249" fill="#3976d6" font-size="15" text-anchor="middle" filter="url(#glow)">◆<animate attributeName="opacity" values="0.55;1;0.55" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></text>
+    <text x="146" y="249" fill="#f4ead5" font-size="14" font-weight="700">Relay</text>
+    <text x="324" y="249" fill="#b8c6dd" font-size="13">Windows &amp; Android companion for Codex, Claude &amp; integrated PC access</text>
+    <text x="934" y="249" fill="#d7b35c" font-size="13">HTML</text>
+
+    <!-- Row 4: Crewweave -->
+    <text x="85" y="292" fill="#3976d6" font-size="15" text-anchor="middle" filter="url(#glow)">◆<animate attributeName="opacity" values="0.55;1;0.55" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></text>
+    <text x="146" y="292" fill="#f4ead5" font-size="14" font-weight="700">Crewweave</text>
+    <text x="324" y="292" fill="#b8c6dd" font-size="13">Multi-agent workspace tracing business notes into reviewed workflows</text>
+    <text x="934" y="292" fill="#8eb8ff" font-size="13">TypeScript</text>
+
+    <!-- Row 5: PayTracker -->
+    <text x="85" y="335" fill="#d7b35c" font-size="15" text-anchor="middle">◇</text>
+    <text x="146" y="335" fill="#f4ead5" font-size="14" font-weight="700">PayTracker</text>
+    <text x="324" y="335" fill="#b8c6dd" font-size="13">Private local-first payslip and shift reconciliation app for Windows</text>
+    <text x="934" y="335" fill="#8eb8ff" font-size="13">Python</text>
+  </g>
+</svg>
